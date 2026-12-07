@@ -1,0 +1,21 @@
+{
+  "training_started": false,
+  "model_weights_updated": false,
+  "original_checkpoint_files": 66,
+  "unique_models_evaluated": 60,
+  "evaluation_cases_per_model": 14320,
+  "total_evaluated_cases": 859200,
+  "original_final_trace_comparisons": 85920,
+  "original_final_trace_mismatches": 0,
+  "canonical_scalar_probe_comparisons": 2160,
+  "canonical_scalar_probe_mismatches": 0,
+  "checkpoint_files_unchanged": 66,
+  "inference_only_unit_tests_run": 6,
+  "inference_only_unit_tests_passed": 6,
+  "png_count": 11,
+  "suite_sha256": "7a517c1196d1bd83e465ccd272ef33c00285c40ce4d41ec62bdcd1c7c0588c3f",
+  "checkpoint_analysis_source_hash": "d53aeaef4efe2abcdec49f986b0f8aa99b4ff365d9c931520c8ff23eb3c6999f",
+  "test_command": "python -B -m unittest discover -s checkpoint_analysis_tests -v",
+  "testing_scope": "six inference-only tests, no training smoke tests executed in this task",
+  "full_scalar_equivalence_limit": "complete final-case equality plus scalar intermediate probes; batched numeric equivalence is not a formal proof for every intermediate forward pass"
+}

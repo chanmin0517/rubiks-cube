@@ -1,0 +1,1123 @@
+{
+  "suite_sha256": "7a517c1196d1bd83e465ccd272ef33c00285c40ce4d41ec62bdcd1c7c0588c3f",
+  "suite_path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments_direct4_matched\\evaluation\\fixed_eval_states\\test.json",
+  "split": "test",
+  "config_direct4": {
+    "experiment": "direct4_matched_control_v1",
+    "experiments_root": "experiments_direct4_matched",
+    "total_steps": 1000000,
+    "train_seeds": [
+      22,
+      42,
+      123
+    ],
+    "direct_max_depth": 4,
+    "curriculum_stages": [
+      {
+        "max_depth": 4,
+        "steps": 1000000
+      }
+    ],
+    "hidden_sizes": [
+      256,
+      256
+    ],
+    "learning_rate": 0.0001,
+    "optimizer": "adam",
+    "loss_function": "smooth_l1",
+    "replay_policy": "retain",
+    "epsilon_schedule": "global_linear",
+    "gamma": 0.99,
+    "batch_size": 128,
+    "replay_capacity": 100000,
+    "learning_starts": 1000,
+    "train_frequency": 4,
+    "target_update_steps": 1000,
+    "gradient_clip": 10.0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_steps": 150000,
+    "max_episode_steps": 30,
+    "eval_max_steps": 100,
+    "success_reward": 1.0,
+    "step_reward": -0.01,
+    "device": "cpu",
+    "torch_threads": 2,
+    "deterministic": true,
+    "reset_attempt_limit": 1000,
+    "log_every": 1000,
+    "checkpoint_every": 100000,
+    "evaluation_every": 100000,
+    "evaluate_initial": true,
+    "eval_max_depth": 15,
+    "eval_cases_per_depth": 1000,
+    "development_cases_per_depth": 64,
+    "eval_seed": 900001,
+    "development_seed": 800001,
+    "enumerate_walk_depth": 3,
+    "walk_enumeration_cap": 100000,
+    "unique_draw_attempts": 200000,
+    "exhaustive_max_depth": 3,
+    "exhaustive_state_cap": 100000
+  },
+  "baseline": {
+    "config": {
+      "experiment": "direct4_matched_control_v1",
+      "experiments_root": "experiments_direct4_matched",
+      "total_steps": 1000000,
+      "train_seeds": [
+        22,
+        42,
+        123
+      ],
+      "direct_max_depth": 4,
+      "curriculum_stages": [
+        {
+          "max_depth": 4,
+          "steps": 1000000
+        }
+      ],
+      "hidden_sizes": [
+        256,
+        256
+      ],
+      "learning_rate": 0.0001,
+      "optimizer": "adam",
+      "loss_function": "smooth_l1",
+      "replay_policy": "retain",
+      "epsilon_schedule": "global_linear",
+      "gamma": 0.99,
+      "batch_size": 128,
+      "replay_capacity": 100000,
+      "learning_starts": 1000,
+      "train_frequency": 4,
+      "target_update_steps": 1000,
+      "gradient_clip": 10.0,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.05,
+      "epsilon_decay_steps": 150000,
+      "max_episode_steps": 30,
+      "eval_max_steps": 100,
+      "success_reward": 1.0,
+      "step_reward": -0.01,
+      "device": "cpu",
+      "torch_threads": 2,
+      "deterministic": true,
+      "reset_attempt_limit": 1000,
+      "log_every": 1000,
+      "checkpoint_every": 100000,
+      "evaluation_every": 100000,
+      "evaluate_initial": true,
+      "eval_max_depth": 15,
+      "eval_cases_per_depth": 1000,
+      "development_cases_per_depth": 64,
+      "eval_seed": 900001,
+      "development_seed": 800001,
+      "enumerate_walk_depth": 3,
+      "walk_enumeration_cap": 100000,
+      "unique_draw_attempts": 200000,
+      "exhaustive_max_depth": 3,
+      "exhaustive_state_cap": 100000
+    },
+    "config_hash": "75e64dae1f5a4d3f3a98895d45dce28845c7edb84288734cd7673a8d1ad01fc8",
+    "baseline_config": {
+      "experiment": "curriculum_vs_direct_v1",
+      "experiments_root": "experiments",
+      "total_steps": 1000000,
+      "train_seeds": [
+        22,
+        42,
+        123
+      ],
+      "direct_max_depth": 10,
+      "curriculum_stages": [
+        {
+          "max_depth": 2,
+          "steps": 200000
+        },
+        {
+          "max_depth": 4,
+          "steps": 200000
+        },
+        {
+          "max_depth": 6,
+          "steps": 200000
+        },
+        {
+          "max_depth": 8,
+          "steps": 200000
+        },
+        {
+          "max_depth": 10,
+          "steps": 200000
+        }
+      ],
+      "hidden_sizes": [
+        256,
+        256
+      ],
+      "learning_rate": 0.0001,
+      "optimizer": "adam",
+      "loss_function": "smooth_l1",
+      "replay_policy": "retain",
+      "epsilon_schedule": "global_linear",
+      "gamma": 0.99,
+      "batch_size": 128,
+      "replay_capacity": 100000,
+      "learning_starts": 1000,
+      "train_frequency": 4,
+      "target_update_steps": 1000,
+      "gradient_clip": 10.0,
+      "epsilon_start": 1.0,
+      "epsilon_end": 0.05,
+      "epsilon_decay_steps": 150000,
+      "max_episode_steps": 30,
+      "eval_max_steps": 100,
+      "success_reward": 1.0,
+      "step_reward": -0.01,
+      "device": "cpu",
+      "torch_threads": 2,
+      "deterministic": true,
+      "reset_attempt_limit": 1000,
+      "log_every": 1000,
+      "checkpoint_every": 100000,
+      "evaluation_every": 100000,
+      "evaluate_initial": true,
+      "eval_max_depth": 15,
+      "eval_cases_per_depth": 1000,
+      "development_cases_per_depth": 64,
+      "eval_seed": 900001,
+      "development_seed": 800001,
+      "enumerate_walk_depth": 3,
+      "walk_enumeration_cap": 100000,
+      "unique_draw_attempts": 200000,
+      "exhaustive_max_depth": 3,
+      "exhaustive_state_cap": 100000
+    },
+    "baseline_config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+    "differences": [
+      {
+        "key": "experiment",
+        "direct10": "curriculum_vs_direct_v1",
+        "direct4": "direct4_matched_control_v1",
+        "role": "output/provenance metadata"
+      },
+      {
+        "key": "experiments_root",
+        "direct10": "experiments",
+        "direct4": "experiments_direct4_matched",
+        "role": "output/provenance metadata"
+      },
+      {
+        "key": "direct_max_depth",
+        "direct10": 10,
+        "direct4": 4,
+        "role": "effective Direct sampling difference"
+      },
+      {
+        "key": "curriculum_stages",
+        "direct10": [
+          {
+            "max_depth": 2,
+            "steps": 200000
+          },
+          {
+            "max_depth": 4,
+            "steps": 200000
+          },
+          {
+            "max_depth": 6,
+            "steps": 200000
+          },
+          {
+            "max_depth": 8,
+            "steps": 200000
+          },
+          {
+            "max_depth": 10,
+            "steps": 200000
+          }
+        ],
+        "direct4": [
+          {
+            "max_depth": 4,
+            "steps": 1000000
+          }
+        ],
+        "role": "unused by Direct; required config validator placeholder"
+      }
+    ],
+    "control_source_hash": "dd672abaa84ecc11cbd234d5149173a7f41670fe718f725388d7fae8459fee5f",
+    "training_source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+    "environment_hash": "7b53f9232f9f7e67251edf87364da62d769b779ff0d23ca1318e4df75362038a",
+    "original_checkpoints": [
+      {
+        "method": "direct",
+        "seed": 22,
+        "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\latest.pt",
+        "checkpoint_sha256": "55c6b47ec4b7325930e8610763d47045ee4e49d951c23c2473d5a137dd92303c",
+        "global_step": 1000000,
+        "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+        "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+        "checkpoint_keys": [
+          "action_rng",
+          "actions",
+          "config",
+          "cuda_rng",
+          "current",
+          "depth_rng",
+          "environment_hash",
+          "episode_return",
+          "episodes",
+          "epsilon_schedule",
+          "global_step",
+          "last_metrics",
+          "method",
+          "model",
+          "next_stage",
+          "optimizer",
+          "rejected_starts",
+          "replay",
+          "schema",
+          "scramble_rng",
+          "seed",
+          "source_hash",
+          "stage",
+          "stage_step",
+          "target",
+          "torch_rng",
+          "updates"
+        ]
+      },
+      {
+        "method": "direct",
+        "seed": 42,
+        "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\latest.pt",
+        "checkpoint_sha256": "05a44383ede1a4a78e0c3dddb580c8bc0149e9621de334625b229f4a42ad65b9",
+        "global_step": 1000000,
+        "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+        "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+        "checkpoint_keys": [
+          "action_rng",
+          "actions",
+          "config",
+          "cuda_rng",
+          "current",
+          "depth_rng",
+          "environment_hash",
+          "episode_return",
+          "episodes",
+          "epsilon_schedule",
+          "global_step",
+          "last_metrics",
+          "method",
+          "model",
+          "next_stage",
+          "optimizer",
+          "rejected_starts",
+          "replay",
+          "schema",
+          "scramble_rng",
+          "seed",
+          "source_hash",
+          "stage",
+          "stage_step",
+          "target",
+          "torch_rng",
+          "updates"
+        ]
+      },
+      {
+        "method": "direct",
+        "seed": 123,
+        "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\latest.pt",
+        "checkpoint_sha256": "1ea3ce56c95f5f23a5c656facd84eca3ff59e3336cc64993062afcdcd2a2530e",
+        "global_step": 1000000,
+        "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+        "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+        "checkpoint_keys": [
+          "action_rng",
+          "actions",
+          "config",
+          "cuda_rng",
+          "current",
+          "depth_rng",
+          "environment_hash",
+          "episode_return",
+          "episodes",
+          "epsilon_schedule",
+          "global_step",
+          "last_metrics",
+          "method",
+          "model",
+          "next_stage",
+          "optimizer",
+          "rejected_starts",
+          "replay",
+          "schema",
+          "scramble_rng",
+          "seed",
+          "source_hash",
+          "stage",
+          "stage_step",
+          "target",
+          "torch_rng",
+          "updates"
+        ]
+      },
+      {
+        "method": "curriculum",
+        "seed": 22,
+        "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\latest.pt",
+        "checkpoint_sha256": "34c6cae16dda2ee36d558d8593ebee0097f7db6de439912c0726cc74e0666319",
+        "global_step": 1000000,
+        "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+        "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+        "checkpoint_keys": [
+          "action_rng",
+          "actions",
+          "config",
+          "cuda_rng",
+          "current",
+          "depth_rng",
+          "environment_hash",
+          "episode_return",
+          "episodes",
+          "epsilon_schedule",
+          "global_step",
+          "last_metrics",
+          "method",
+          "model",
+          "next_stage",
+          "optimizer",
+          "rejected_starts",
+          "replay",
+          "schema",
+          "scramble_rng",
+          "seed",
+          "source_hash",
+          "stage",
+          "stage_step",
+          "target",
+          "torch_rng",
+          "updates"
+        ]
+      },
+      {
+        "method": "curriculum",
+        "seed": 42,
+        "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\latest.pt",
+        "checkpoint_sha256": "bafece649385e7af0585c687611f5ab4feda9c57387decbbd1e5e0aa103cd050",
+        "global_step": 1000000,
+        "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+        "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+        "checkpoint_keys": [
+          "action_rng",
+          "actions",
+          "config",
+          "cuda_rng",
+          "current",
+          "depth_rng",
+          "environment_hash",
+          "episode_return",
+          "episodes",
+          "epsilon_schedule",
+          "global_step",
+          "last_metrics",
+          "method",
+          "model",
+          "next_stage",
+          "optimizer",
+          "rejected_starts",
+          "replay",
+          "schema",
+          "scramble_rng",
+          "seed",
+          "source_hash",
+          "stage",
+          "stage_step",
+          "target",
+          "torch_rng",
+          "updates"
+        ]
+      },
+      {
+        "method": "curriculum",
+        "seed": 123,
+        "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\latest.pt",
+        "checkpoint_sha256": "2cbc72c21258d269950b270b265d3b149d13d5ca9e81356b65e8c0e700a403cf",
+        "global_step": 1000000,
+        "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+        "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+        "checkpoint_keys": [
+          "action_rng",
+          "actions",
+          "config",
+          "cuda_rng",
+          "current",
+          "depth_rng",
+          "environment_hash",
+          "episode_return",
+          "episodes",
+          "epsilon_schedule",
+          "global_step",
+          "last_metrics",
+          "method",
+          "model",
+          "next_stage",
+          "optimizer",
+          "rejected_starts",
+          "replay",
+          "schema",
+          "scramble_rng",
+          "seed",
+          "source_hash",
+          "stage",
+          "stage_step",
+          "target",
+          "torch_rng",
+          "updates"
+        ]
+      }
+    ],
+    "training_executed": false
+  },
+  "missing": [],
+  "measured_models": 90,
+  "selection": "No test-based model choice; final endpoint remains 1M",
+  "limits": "n=3 training seeds; t intervals are uncertain; walk depth is not shortest distance; Direct-4 vs Curriculum-10 also changes the training range and cannot isolate curriculum order",
+  "policy": "Greedy, 100 actions; no training during evaluation",
+  "observations": [
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 100000,
+      "checkpoint_sha256": "4ab10685a430942374ec2797514536671bfefb9dc8dd4e9758b0bad09cbd2cb8",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step100000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 1000000,
+      "checkpoint_sha256": "23f3425549b96801bc8edc712a0af05e22eb9f05d816fd2999c306f573ddd3a3",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step1000000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 200000,
+      "checkpoint_sha256": "a8ec76d186d6e145217d60a0616937a46b1d96db27cf5d735a16dba812dcbf15",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step200000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 300000,
+      "checkpoint_sha256": "c891e78ed333d506e94e02e2ef324d63d4947fe41493fb3046df2de9670e2ff2",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step300000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 400000,
+      "checkpoint_sha256": "378cfcbada06f245cc77779eee90a9d2e97453997bcadde8ed60394c5e7e7258",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step400000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 500000,
+      "checkpoint_sha256": "db8a28913ab92d00cc5f70afe69d9e77fd40f3858df769c27a68af6a4255469d",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step500000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 600000,
+      "checkpoint_sha256": "d9f0944d0f0788f6d2fb3140f461c8d7318961fd687a593dd60f6dc6b18aa277",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step600000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 700000,
+      "checkpoint_sha256": "8bc36f7c4180dbadaadc0838e64c2b749ef5c3c2885beb15841d61998d7fa692",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step700000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 800000,
+      "checkpoint_sha256": "3a62dfd020b50f555243eac3a35a89e44d3a0e8359e89d037eb2f3e66f6f6d75",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step800000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 123,
+      "actual_step": 900000,
+      "checkpoint_sha256": "ee7a1a7958dbed32fee4ac11de74a4586c6d9fbef04fdb2f5d9da323eacba768",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed123_step900000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 100000,
+      "checkpoint_sha256": "341c3af572cd4534739f6e2b9921f087f29046703ce914e030a06eddc59bbd8c",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step100000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 1000000,
+      "checkpoint_sha256": "8967d1e8d2af5eaa1cbfe9b5fd22edd2ca404c8cbe945e9fedb38b13c8e8481c",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step1000000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 200000,
+      "checkpoint_sha256": "e4d2c448148dd89025439f4345b5047f9d32b1a61b9926612e0983c1f3709b64",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step200000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 300000,
+      "checkpoint_sha256": "136935c39b9b617553068066ba970f605239b64fedce329adde815d2b8fcf2e5",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step300000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 400000,
+      "checkpoint_sha256": "22c0ab076decdee285ad4cc5c6f7d9ce31260d28c20c2d3fd2c45ccab7c8170b",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step400000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 500000,
+      "checkpoint_sha256": "800c1b3cc46f6114f309c5b3256aa6f5b0673864f73e4bca968f83204340017f",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step500000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 600000,
+      "checkpoint_sha256": "923e8fd040b80dbf3885ebc81f634ab497e82c9bf470e9c3b93ac9b8933fc46e",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step600000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 700000,
+      "checkpoint_sha256": "3183ed53939703aded8247091eb95d0d3506e35619354d84e691c7907dfa2e7a",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step700000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 800000,
+      "checkpoint_sha256": "e78f8aced7036039189e5d1ded32ef2bc5cec862e566dc83ebb5bdab2c287337",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step800000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 22,
+      "actual_step": 900000,
+      "checkpoint_sha256": "255f6f61ae89a88dc088e547c235f935b48ca18a391bda529272658583e0332e",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed22_step900000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 100000,
+      "checkpoint_sha256": "6175b17c1a327d68aa4941bbd88fcaef0feb3753f00a9a095b7f7c1d3bec996c",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step100000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 1000000,
+      "checkpoint_sha256": "1da424f52f716682dec6894266f67bc0e98fa54b86ed7afcc6876b0c68e3f2c5",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step1000000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 200000,
+      "checkpoint_sha256": "2ef7af26b4911a554cd30750afa43dd457257649652bce1062493f2c5e75a80b",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step200000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 300000,
+      "checkpoint_sha256": "b0b3f7643d8e61dab36f9f029cfefddb275b20bb2eeb071990cd5a00079b87ef",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step300000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 400000,
+      "checkpoint_sha256": "f0ae6824c9487c85aa19fe5e672e4ab46d16d826e306bc68f434205a5a77b2b3",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step400000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 500000,
+      "checkpoint_sha256": "5587fdc3d6ff401e05a5b48c678d5d79b7ef6b07868fcd14bf81310bc64ad037",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step500000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 600000,
+      "checkpoint_sha256": "d935712635c0521bdaa40dfde62b386b5c134953bac62ea97d706b0948a43df2",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step600000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 700000,
+      "checkpoint_sha256": "45809fed7a7f0f7633b3a15b969a2e99702c5e986cbedba1e39b9c04b9e15818",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step700000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 800000,
+      "checkpoint_sha256": "2305efe8e60f9b1e8c7aaaf2c0e4a25970310be88ea67ae9196bec47549a44a2",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step800000\\summary.json"
+    },
+    {
+      "label": "Direct-4",
+      "seed": 42,
+      "actual_step": 900000,
+      "checkpoint_sha256": "75a7b4e7a16a9bc76f23b4d0c26a64995192682bbf20805687cac4355bad4a02",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\analyses_direct4\\test_001\\models\\direct4_seed42_step900000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 1000000,
+      "checkpoint_sha256": "2cbc72c21258d269950b270b265d3b149d13d5ca9e81356b65e8c0e700a403cf",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed123_step1000000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 200000,
+      "checkpoint_sha256": "f363d734789fa379cc8f11499a76ca6ba4fabfca32730dfed149ac3ef02335bf",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed123_step200000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 400000,
+      "checkpoint_sha256": "5c73aacee81ba67aa765d6976942d4821d4c0745f338b2711fbc36ab853605c0",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed123_step400000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 600000,
+      "checkpoint_sha256": "16afa2d3f7ae77b817b42efbca7aa1279beb359c18a2a81d5881a904f1d021ba",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed123_step600000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 800000,
+      "checkpoint_sha256": "4eafd92d4eb4a896630eb06fb74d1414b400b52c55b477f511a158b2bd791597",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed123_step800000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 1000000,
+      "checkpoint_sha256": "34c6cae16dda2ee36d558d8593ebee0097f7db6de439912c0726cc74e0666319",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed22_step1000000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 200000,
+      "checkpoint_sha256": "2c0a0e61779c032e012d12651527bbc02b597aa74cc5e6499fa51c94bc0a985c",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed22_step200000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 400000,
+      "checkpoint_sha256": "e045fb7d6281b88171326046990d6b22baedc34299e0a2583ed1c61404c5100c",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed22_step400000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 600000,
+      "checkpoint_sha256": "e4622590cd573618305c606fdbfa8e8e1f8eb2d74acc07ebd0d82d910443df1b",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed22_step600000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 800000,
+      "checkpoint_sha256": "3b12a3dad83b930958b60ffb486632dd843a8aaedb75d1ce9ca838ee93fbaec6",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed22_step800000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 1000000,
+      "checkpoint_sha256": "bafece649385e7af0585c687611f5ab4feda9c57387decbbd1e5e0aa103cd050",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed42_step1000000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 200000,
+      "checkpoint_sha256": "f09a821e660f36aa3efeaaea4cc4be931120f3fc990c8bb37bbe295311009436",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed42_step200000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 400000,
+      "checkpoint_sha256": "789547e1b92fdc54ed57a5167dee2d919d9a63792070b22e9350fd8f35149dca",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed42_step400000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 600000,
+      "checkpoint_sha256": "ebe71f4f6df2397fc56178bda9f5a817722ff8966dc2d746492f0d2bc8f3d098",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed42_step600000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 800000,
+      "checkpoint_sha256": "d1f80f82b40c32312025abf7c8aa9f644d2fa8259514bee80d50cf5926818769",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\curriculum_seed42_step800000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 1000000,
+      "checkpoint_sha256": "1ea3ce56c95f5f23a5c656facd84eca3ff59e3336cc64993062afcdcd2a2530e",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed123_step1000000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 200000,
+      "checkpoint_sha256": "ca8532069c54bde46fdd9a9ce5a562ee999176d7696c5e89df5e88a08c6906ee",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed123_step200000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 400000,
+      "checkpoint_sha256": "93ea74c8fb6398955316ce868c188f1fc4b6eeff9f4e21adb65123626bc1103e",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed123_step400000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 600000,
+      "checkpoint_sha256": "43f8f51615f82df23e59071e8727251017dc6dc2099ba50bdbf92a3f27fb1416",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed123_step600000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 800000,
+      "checkpoint_sha256": "62736839c36699663c1a888499bee55fa8669af0059198bb319f03e1321afa22",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed123_step800000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 1000000,
+      "checkpoint_sha256": "55c6b47ec4b7325930e8610763d47045ee4e49d951c23c2473d5a137dd92303c",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed22_step1000000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 200000,
+      "checkpoint_sha256": "8a9eebbe9ba44d61a00443e2445df2959fc78727362dd64adda13dfd5b5cd85f",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed22_step200000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 400000,
+      "checkpoint_sha256": "c4d1ea14296c72137501262f8d5fd8a0d0377708221f14d80760960a84011865",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed22_step400000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 600000,
+      "checkpoint_sha256": "8437af9079b86821746b01478a275013b1edee04f13668bb5e435c28fb28a954",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed22_step600000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 800000,
+      "checkpoint_sha256": "baf2279d6aa10d637a508093fde20f8c5f5682c0861970b3f3661e4d82a27484",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed22_step800000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 1000000,
+      "checkpoint_sha256": "05a44383ede1a4a78e0c3dddb580c8bc0149e9621de334625b229f4a42ad65b9",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed42_step1000000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 200000,
+      "checkpoint_sha256": "73cddefdc7e45e25a08b18437ee958da69b59f233449a3d987cffd98f8d21cd2",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed42_step200000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 400000,
+      "checkpoint_sha256": "8f8c6963c94181b81702afdf8202c5c0b4a7d54294ee5cd3f9e2c3c815b5ab60",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed42_step400000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 600000,
+      "checkpoint_sha256": "44ce119023d1259fc51c7081c8f74b615f296de9933b3a338d3ae528f484f998",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed42_step600000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 800000,
+      "checkpoint_sha256": "d5f0b8fa452c17054fe52067eceefb700ac09e5ead54b11d03e925714d5add3e",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\even_001\\models\\direct_seed42_step800000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 100000,
+      "checkpoint_sha256": "f10895b8d84d9a0b45a6ae3d59b75f65e5ed02aac59590e6a38f32f01753a943",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed123_step100000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 300000,
+      "checkpoint_sha256": "3111d37e4ccec4ca4b00baf4a58b37cf4f569d96c7dc87ed10af4ad7ca520f74",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed123_step300000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 500000,
+      "checkpoint_sha256": "a214971d566417335fbe388bf9b186044223ecf89263b5a8af4b5895bd949605",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed123_step500000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 700000,
+      "checkpoint_sha256": "4baa47297e7e502774e76e88e4c3a14cd7db301adf5e0215bd1ee6f6eac1011f",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed123_step700000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 123,
+      "actual_step": 900000,
+      "checkpoint_sha256": "3651cf2bc46679cae3328529a0e842ff22e96d8a1016ae251b1e4f80b37c70d7",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed123_step900000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 100000,
+      "checkpoint_sha256": "9d78dae9dbb05c8fbb142d95dd9854e01eef0195c22b89dcd3c804655b08267d",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed22_step100000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 300000,
+      "checkpoint_sha256": "fb734cae2e5f5bb151aa7bae0144beb42da2a90fab89ffb975d66543534ea8b5",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed22_step300000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 500000,
+      "checkpoint_sha256": "cb6ca2d8b766ac1a470eea473fef3d22fa22d39e0d8d4d9cd06d0c5b852ca623",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed22_step500000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 700000,
+      "checkpoint_sha256": "b6af047617de683584a5834f604e0d4ab4c78a514479f88c3939b4b07cce5b0f",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed22_step700000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 22,
+      "actual_step": 900000,
+      "checkpoint_sha256": "10700f603090d2b5794ffcfc742bc6592933d762461c06d1023f653a38b08a3c",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed22_step900000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 100000,
+      "checkpoint_sha256": "403b74503c2a4da59f5f5fa63d041553966a4362e970d54f1f33a734fbca3338",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed42_step100000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 300000,
+      "checkpoint_sha256": "d40e0d658ff0cec1e0f86c0ff9cbd6968d7eac9dbb022fc995b58d8bd61a7f7d",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed42_step300000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 500000,
+      "checkpoint_sha256": "c32d3cd439557ebe35e6fcb61eaa9603c6b0eda73bffdfd0848305fc5afcf8ce",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed42_step500000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 700000,
+      "checkpoint_sha256": "63a382e774b74948755f5be78d9ce16096726531a06cea3691e125402a98fe0c",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed42_step700000\\summary.json"
+    },
+    {
+      "label": "Curriculum-10",
+      "seed": 42,
+      "actual_step": 900000,
+      "checkpoint_sha256": "f0ff9562ba199bdfae18c8543b2e01717dcc8f47f404bb87135b63dae1bba9ea",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\curriculum_seed42_step900000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 100000,
+      "checkpoint_sha256": "f32e68ca0509c1a5bf38fb62c8e41f0724d324169e679e0a55d2e6bea28dbd5c",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed123_step100000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 300000,
+      "checkpoint_sha256": "796e9bc0ef8fc28a22a231b5efaaa6d8b8c3f0b7d66470e0367fd7cad90ef572",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed123_step300000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 500000,
+      "checkpoint_sha256": "4675f8931e8e55e12a52e13ebe665bcda7a42af829365774943df0c3c5bb0553",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed123_step500000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 700000,
+      "checkpoint_sha256": "14a2d8d267e359cc6014a517f9679cedeab6ce6697835c733a99ac72b5055753",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed123_step700000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 123,
+      "actual_step": 900000,
+      "checkpoint_sha256": "027a2d83b37f14c13345baa017deaad90b5b2ce06cbef066a6c0e6fc6a9952b9",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed123_step900000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 100000,
+      "checkpoint_sha256": "e5099d101342e0f439239a36ba9b3d3b928e23a3cfa107efbca230abb679ff1d",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed22_step100000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 300000,
+      "checkpoint_sha256": "ae0434aade4bcc1c8c96c65499fe78bde26bec33fc5805a3b2d55017e9393e88",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed22_step300000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 500000,
+      "checkpoint_sha256": "d5ba0f55119c44ebb7f5bcd33ab3071e8cec450bbec0be8692c6d73306e2eed4",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed22_step500000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 700000,
+      "checkpoint_sha256": "b8522d96713a8868cd8aab667889ed4454bcfbe4d8139140c137c4676dfabb69",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed22_step700000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 22,
+      "actual_step": 900000,
+      "checkpoint_sha256": "eb5bdb21990533249dcc1d734830224abc3b4438d957f6a4047b733868ca9b1d",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed22_step900000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 100000,
+      "checkpoint_sha256": "518e50afa8bf611f31714c1c4e4aa1ce4ad3dde1cd0fcfa8ecb20e7f991ed69b",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed42_step100000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 300000,
+      "checkpoint_sha256": "77bff0d3d54d119b71575bb85578ccdcddb832d7d638a94823a069eeefb31a63",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed42_step300000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 500000,
+      "checkpoint_sha256": "bc7a2375217a8c9de5bcfc409ce581ccb1a4a6804e3a821657a22fc85c8985fa",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed42_step500000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 700000,
+      "checkpoint_sha256": "b5804bdd55af1f16381a263878ca15f16b9dd3e3f108bea143c98b6d1e727baf",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed42_step700000\\summary.json"
+    },
+    {
+      "label": "Direct-10",
+      "seed": 42,
+      "actual_step": 900000,
+      "checkpoint_sha256": "f9c1b0e7d303986888efb3eee7f7ccc6905049c608c744ed823b8b4257154905",
+      "summary_file": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\checkpoint_analysis_runs\\verified_001\\odd_001\\models\\direct_seed42_step900000\\summary.json"
+    }
+  ],
+  "training_performed": false
+}

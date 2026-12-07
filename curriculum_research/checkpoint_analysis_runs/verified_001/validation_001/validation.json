@@ -1,0 +1,828 @@
+{
+  "schema": 1,
+  "all_passed": true,
+  "model_count": 60,
+  "cases_per_model": 36,
+  "selection": "first two stored ids per kind/depth, selected before viewing outcomes",
+  "trace_fields": [
+    "success",
+    "solution_moves",
+    "actions_taken",
+    "state_revisits",
+    "immediate_inverses",
+    "repeated_actions",
+    "timeout",
+    "actions"
+  ],
+  "model_checks": [
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 100000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 200000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 300000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 400000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 500000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 600000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 700000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 800000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 900000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "step": 1000000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 100000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 200000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 300000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 400000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 500000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 600000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 700000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 800000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 900000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "step": 1000000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 100000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 200000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 300000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 400000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 500000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 600000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 700000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 800000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 900000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "step": 1000000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 100000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 200000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 300000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 400000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 500000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 600000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 700000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 800000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 900000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "step": 1000000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 100000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 200000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 300000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 400000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 500000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 600000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 700000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 800000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 900000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "step": 1000000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 100000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 200000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 300000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 400000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 500000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 600000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 700000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 800000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 900000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "step": 1000000,
+      "canonical_scalar_cases": 36,
+      "mismatches": [],
+      "checkpoint_unchanged": true,
+      "evaluation_parameter_hash_unchanged": true
+    }
+  ],
+  "file_checks": [
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\latest.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_100000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_1000000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_200000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_300000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_400000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_500000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_600000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_700000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_800000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_900000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\latest.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_100000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_1000000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_200000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_300000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_400000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_500000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_600000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_700000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_800000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_900000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\latest.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_100000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_1000000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_200000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_300000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_400000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_500000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_600000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_700000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_800000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_900000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\latest.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_100000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_1000000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_200000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_300000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_400000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_500000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_600000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_700000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_800000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_900000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\latest.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_100000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_1000000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_200000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_300000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_400000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_500000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_600000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_700000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_800000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_900000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\latest.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_100000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_1000000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_200000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_300000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_400000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_500000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_600000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_700000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_800000.pt",
+      "unchanged": true
+    },
+    {
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_900000.pt",
+      "unchanged": true
+    }
+  ],
+  "training_started": false,
+  "weights_updated": false,
+  "limitation": "complete final-case equality plus scalar intermediate probes; batched numeric equivalence is not a formal proof for every intermediate forward pass"
+}

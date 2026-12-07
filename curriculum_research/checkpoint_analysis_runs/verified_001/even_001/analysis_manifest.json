@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+  "config": {
+    "experiment": "curriculum_vs_direct_v1",
+    "experiments_root": "experiments",
+    "total_steps": 1000000,
+    "train_seeds": [
+      22,
+      42,
+      123
+    ],
+    "direct_max_depth": 10,
+    "curriculum_stages": [
+      {
+        "max_depth": 2,
+        "steps": 200000
+      },
+      {
+        "max_depth": 4,
+        "steps": 200000
+      },
+      {
+        "max_depth": 6,
+        "steps": 200000
+      },
+      {
+        "max_depth": 8,
+        "steps": 200000
+      },
+      {
+        "max_depth": 10,
+        "steps": 200000
+      }
+    ],
+    "hidden_sizes": [
+      256,
+      256
+    ],
+    "learning_rate": 0.0001,
+    "optimizer": "adam",
+    "loss_function": "smooth_l1",
+    "replay_policy": "retain",
+    "epsilon_schedule": "global_linear",
+    "gamma": 0.99,
+    "batch_size": 128,
+    "replay_capacity": 100000,
+    "learning_starts": 1000,
+    "train_frequency": 4,
+    "target_update_steps": 1000,
+    "gradient_clip": 10.0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_steps": 150000,
+    "max_episode_steps": 30,
+    "eval_max_steps": 100,
+    "success_reward": 1.0,
+    "step_reward": -0.01,
+    "device": "cpu",
+    "torch_threads": 2,
+    "deterministic": true,
+    "reset_attempt_limit": 1000,
+    "log_every": 1000,
+    "checkpoint_every": 100000,
+    "evaluation_every": 100000,
+    "evaluate_initial": true,
+    "eval_max_depth": 15,
+    "eval_cases_per_depth": 1000,
+    "development_cases_per_depth": 64,
+    "eval_seed": 900001,
+    "development_seed": 800001,
+    "enumerate_walk_depth": 3,
+    "walk_enumeration_cap": 100000,
+    "unique_draw_attempts": 200000,
+    "exhaustive_max_depth": 3,
+    "exhaustive_state_cap": 100000
+  },
+  "suite_sha256": "7a517c1196d1bd83e465ccd272ef33c00285c40ce4d41ec62bdcd1c7c0588c3f",
+  "suite_path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\evaluation\\fixed_eval_states\\test.json",
+  "split": "test",
+  "test_use": "post-hoc trajectory diagnosis; NOT checkpoint selection or hyperparameter tuning",
+  "selection_policy": "evaluate predeclared stored step grid, keep 1M as original final endpoint",
+  "analysis_source_hash": "d53aeaef4efe2abcdec49f986b0f8aa99b4ff365d9c931520c8ff23eb3c6999f",
+  "eval_max_steps": 100,
+  "main_cases": 13126,
+  "total_cases": 14320,
+  "training_started": false,
+  "backend_requested": "batch",
+  "batch_size": 1024,
+  "floating_point_note": "batch near ties use original scalar greedy; compare all six final action traces against saved scalar evaluation",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5"
+}

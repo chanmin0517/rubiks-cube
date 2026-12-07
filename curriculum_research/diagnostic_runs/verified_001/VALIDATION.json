@@ -1,0 +1,38 @@
+{
+  "diagnostic_tests_run": 8,
+  "diagnostic_tests_passed": 8,
+  "long_training_started": false,
+  "models_unchanged": [
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "unchanged_since_final_evaluation": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "unchanged_since_final_evaluation": true
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "unchanged_since_final_evaluation": true
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "unchanged_since_final_evaluation": true
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "unchanged_since_final_evaluation": true
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "unchanged_since_final_evaluation": true
+    }
+  ],
+  "historical_target_sync_limitation": "source and unit tests checked; not every past step directly logged"
+}

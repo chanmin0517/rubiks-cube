@@ -1,0 +1,7 @@
+﻿method,seed,logged_episodes,success_episodes,success_before_epsilon_min,success_last_100k,replay_success,replay_size,one_step_correct
+direct,22,42843,11077,887,425,425,100000,0
+direct,42,42462,10645,812,8,8,100000,0
+direct,123,42253,10388,975,181,181,100000,0
+curriculum,22,156582,135185,21626,2572,2572,100000,12
+curriculum,42,154642,133048,20942,2271,2271,100000,12
+curriculum,123,154032,132405,19067,2533,2533,100000,12

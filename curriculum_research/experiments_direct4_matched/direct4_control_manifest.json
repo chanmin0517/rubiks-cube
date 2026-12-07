@@ -1,0 +1,422 @@
+{
+  "config": {
+    "experiment": "direct4_matched_control_v1",
+    "experiments_root": "experiments_direct4_matched",
+    "total_steps": 1000000,
+    "train_seeds": [
+      22,
+      42,
+      123
+    ],
+    "direct_max_depth": 4,
+    "curriculum_stages": [
+      {
+        "max_depth": 4,
+        "steps": 1000000
+      }
+    ],
+    "hidden_sizes": [
+      256,
+      256
+    ],
+    "learning_rate": 0.0001,
+    "optimizer": "adam",
+    "loss_function": "smooth_l1",
+    "replay_policy": "retain",
+    "epsilon_schedule": "global_linear",
+    "gamma": 0.99,
+    "batch_size": 128,
+    "replay_capacity": 100000,
+    "learning_starts": 1000,
+    "train_frequency": 4,
+    "target_update_steps": 1000,
+    "gradient_clip": 10.0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_steps": 150000,
+    "max_episode_steps": 30,
+    "eval_max_steps": 100,
+    "success_reward": 1.0,
+    "step_reward": -0.01,
+    "device": "cpu",
+    "torch_threads": 2,
+    "deterministic": true,
+    "reset_attempt_limit": 1000,
+    "log_every": 1000,
+    "checkpoint_every": 100000,
+    "evaluation_every": 100000,
+    "evaluate_initial": true,
+    "eval_max_depth": 15,
+    "eval_cases_per_depth": 1000,
+    "development_cases_per_depth": 64,
+    "eval_seed": 900001,
+    "development_seed": 800001,
+    "enumerate_walk_depth": 3,
+    "walk_enumeration_cap": 100000,
+    "unique_draw_attempts": 200000,
+    "exhaustive_max_depth": 3,
+    "exhaustive_state_cap": 100000
+  },
+  "config_hash": "75e64dae1f5a4d3f3a98895d45dce28845c7edb84288734cd7673a8d1ad01fc8",
+  "baseline_config": {
+    "experiment": "curriculum_vs_direct_v1",
+    "experiments_root": "experiments",
+    "total_steps": 1000000,
+    "train_seeds": [
+      22,
+      42,
+      123
+    ],
+    "direct_max_depth": 10,
+    "curriculum_stages": [
+      {
+        "max_depth": 2,
+        "steps": 200000
+      },
+      {
+        "max_depth": 4,
+        "steps": 200000
+      },
+      {
+        "max_depth": 6,
+        "steps": 200000
+      },
+      {
+        "max_depth": 8,
+        "steps": 200000
+      },
+      {
+        "max_depth": 10,
+        "steps": 200000
+      }
+    ],
+    "hidden_sizes": [
+      256,
+      256
+    ],
+    "learning_rate": 0.0001,
+    "optimizer": "adam",
+    "loss_function": "smooth_l1",
+    "replay_policy": "retain",
+    "epsilon_schedule": "global_linear",
+    "gamma": 0.99,
+    "batch_size": 128,
+    "replay_capacity": 100000,
+    "learning_starts": 1000,
+    "train_frequency": 4,
+    "target_update_steps": 1000,
+    "gradient_clip": 10.0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_steps": 150000,
+    "max_episode_steps": 30,
+    "eval_max_steps": 100,
+    "success_reward": 1.0,
+    "step_reward": -0.01,
+    "device": "cpu",
+    "torch_threads": 2,
+    "deterministic": true,
+    "reset_attempt_limit": 1000,
+    "log_every": 1000,
+    "checkpoint_every": 100000,
+    "evaluation_every": 100000,
+    "evaluate_initial": true,
+    "eval_max_depth": 15,
+    "eval_cases_per_depth": 1000,
+    "development_cases_per_depth": 64,
+    "eval_seed": 900001,
+    "development_seed": 800001,
+    "enumerate_walk_depth": 3,
+    "walk_enumeration_cap": 100000,
+    "unique_draw_attempts": 200000,
+    "exhaustive_max_depth": 3,
+    "exhaustive_state_cap": 100000
+  },
+  "baseline_config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+  "differences": [
+    {
+      "key": "experiment",
+      "direct10": "curriculum_vs_direct_v1",
+      "direct4": "direct4_matched_control_v1",
+      "role": "output/provenance metadata"
+    },
+    {
+      "key": "experiments_root",
+      "direct10": "experiments",
+      "direct4": "experiments_direct4_matched",
+      "role": "output/provenance metadata"
+    },
+    {
+      "key": "direct_max_depth",
+      "direct10": 10,
+      "direct4": 4,
+      "role": "effective Direct sampling difference"
+    },
+    {
+      "key": "curriculum_stages",
+      "direct10": [
+        {
+          "max_depth": 2,
+          "steps": 200000
+        },
+        {
+          "max_depth": 4,
+          "steps": 200000
+        },
+        {
+          "max_depth": 6,
+          "steps": 200000
+        },
+        {
+          "max_depth": 8,
+          "steps": 200000
+        },
+        {
+          "max_depth": 10,
+          "steps": 200000
+        }
+      ],
+      "direct4": [
+        {
+          "max_depth": 4,
+          "steps": 1000000
+        }
+      ],
+      "role": "unused by Direct; required config validator placeholder"
+    }
+  ],
+  "control_source_hash": "dd672abaa84ecc11cbd234d5149173a7f41670fe718f725388d7fae8459fee5f",
+  "training_source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+  "environment_hash": "7b53f9232f9f7e67251edf87364da62d769b779ff0d23ca1318e4df75362038a",
+  "original_checkpoints": [
+    {
+      "method": "direct",
+      "seed": 22,
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\latest.pt",
+      "checkpoint_sha256": "55c6b47ec4b7325930e8610763d47045ee4e49d951c23c2473d5a137dd92303c",
+      "global_step": 1000000,
+      "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+      "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+      "checkpoint_keys": [
+        "action_rng",
+        "actions",
+        "config",
+        "cuda_rng",
+        "current",
+        "depth_rng",
+        "environment_hash",
+        "episode_return",
+        "episodes",
+        "epsilon_schedule",
+        "global_step",
+        "last_metrics",
+        "method",
+        "model",
+        "next_stage",
+        "optimizer",
+        "rejected_starts",
+        "replay",
+        "schema",
+        "scramble_rng",
+        "seed",
+        "source_hash",
+        "stage",
+        "stage_step",
+        "target",
+        "torch_rng",
+        "updates"
+      ]
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\latest.pt",
+      "checkpoint_sha256": "05a44383ede1a4a78e0c3dddb580c8bc0149e9621de334625b229f4a42ad65b9",
+      "global_step": 1000000,
+      "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+      "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+      "checkpoint_keys": [
+        "action_rng",
+        "actions",
+        "config",
+        "cuda_rng",
+        "current",
+        "depth_rng",
+        "environment_hash",
+        "episode_return",
+        "episodes",
+        "epsilon_schedule",
+        "global_step",
+        "last_metrics",
+        "method",
+        "model",
+        "next_stage",
+        "optimizer",
+        "rejected_starts",
+        "replay",
+        "schema",
+        "scramble_rng",
+        "seed",
+        "source_hash",
+        "stage",
+        "stage_step",
+        "target",
+        "torch_rng",
+        "updates"
+      ]
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\latest.pt",
+      "checkpoint_sha256": "1ea3ce56c95f5f23a5c656facd84eca3ff59e3336cc64993062afcdcd2a2530e",
+      "global_step": 1000000,
+      "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+      "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+      "checkpoint_keys": [
+        "action_rng",
+        "actions",
+        "config",
+        "cuda_rng",
+        "current",
+        "depth_rng",
+        "environment_hash",
+        "episode_return",
+        "episodes",
+        "epsilon_schedule",
+        "global_step",
+        "last_metrics",
+        "method",
+        "model",
+        "next_stage",
+        "optimizer",
+        "rejected_starts",
+        "replay",
+        "schema",
+        "scramble_rng",
+        "seed",
+        "source_hash",
+        "stage",
+        "stage_step",
+        "target",
+        "torch_rng",
+        "updates"
+      ]
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\latest.pt",
+      "checkpoint_sha256": "34c6cae16dda2ee36d558d8593ebee0097f7db6de439912c0726cc74e0666319",
+      "global_step": 1000000,
+      "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+      "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+      "checkpoint_keys": [
+        "action_rng",
+        "actions",
+        "config",
+        "cuda_rng",
+        "current",
+        "depth_rng",
+        "environment_hash",
+        "episode_return",
+        "episodes",
+        "epsilon_schedule",
+        "global_step",
+        "last_metrics",
+        "method",
+        "model",
+        "next_stage",
+        "optimizer",
+        "rejected_starts",
+        "replay",
+        "schema",
+        "scramble_rng",
+        "seed",
+        "source_hash",
+        "stage",
+        "stage_step",
+        "target",
+        "torch_rng",
+        "updates"
+      ]
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\latest.pt",
+      "checkpoint_sha256": "bafece649385e7af0585c687611f5ab4feda9c57387decbbd1e5e0aa103cd050",
+      "global_step": 1000000,
+      "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+      "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+      "checkpoint_keys": [
+        "action_rng",
+        "actions",
+        "config",
+        "cuda_rng",
+        "current",
+        "depth_rng",
+        "environment_hash",
+        "episode_return",
+        "episodes",
+        "epsilon_schedule",
+        "global_step",
+        "last_metrics",
+        "method",
+        "model",
+        "next_stage",
+        "optimizer",
+        "rejected_starts",
+        "replay",
+        "schema",
+        "scramble_rng",
+        "seed",
+        "source_hash",
+        "stage",
+        "stage_step",
+        "target",
+        "torch_rng",
+        "updates"
+      ]
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "checkpoint": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\latest.pt",
+      "checkpoint_sha256": "2cbc72c21258d269950b270b265d3b149d13d5ca9e81356b65e8c0e700a403cf",
+      "global_step": 1000000,
+      "config_hash": "194c96bfa47aea8025410a76780c80acc583487a0ca5286cbd6f22c85bdaac72",
+      "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+      "checkpoint_keys": [
+        "action_rng",
+        "actions",
+        "config",
+        "cuda_rng",
+        "current",
+        "depth_rng",
+        "environment_hash",
+        "episode_return",
+        "episodes",
+        "epsilon_schedule",
+        "global_step",
+        "last_metrics",
+        "method",
+        "model",
+        "next_stage",
+        "optimizer",
+        "rejected_starts",
+        "replay",
+        "schema",
+        "scramble_rng",
+        "seed",
+        "source_hash",
+        "stage",
+        "stage_step",
+        "target",
+        "torch_rng",
+        "updates"
+      ]
+    }
+  ],
+  "training_executed": false
+}

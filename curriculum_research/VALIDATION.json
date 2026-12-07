@@ -1,0 +1,118 @@
+{
+  "scope": "unit tests and isolated toy 20-step smoke runs only; no 1M-step experiment training",
+  "tests_run": 28,
+  "tests_passed": 27,
+  "tests_skipped": 1,
+  "skip_reason": "optional gymnasium not installed",
+  "source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7",
+  "environment_hash": "7b53f9232f9f7e67251edf87364da62d769b779ff0d23ca1318e4df75362038a",
+  "syntax_files": 17,
+  "test_cases": 14320,
+  "test_counts": {
+    "unique_walk:1": 12,
+    "unique_walk:2": 114,
+    "unique_walk:3": 1000,
+    "unique_walk:4": 1000,
+    "unique_walk:5": 1000,
+    "unique_walk:6": 1000,
+    "unique_walk:7": 1000,
+    "unique_walk:8": 1000,
+    "unique_walk:9": 1000,
+    "unique_walk:10": 1000,
+    "unique_walk:11": 1000,
+    "unique_walk:12": 1000,
+    "unique_walk:13": 1000,
+    "unique_walk:14": 1000,
+    "unique_walk:15": 1000,
+    "exhaustive:1": 12,
+    "exhaustive:2": 114,
+    "exhaustive:3": 1068
+  },
+  "test_sha256": "7a517c1196d1bd83e465ccd272ef33c00285c40ce4d41ec62bdcd1c7c0588c3f",
+  "development_cases": 908,
+  "development_sha256": "bc043947a167f690edd197a7eb4a68f55a392f8612fd47c42b6a48c56c315a60",
+  "packages": {
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "tensorboard": "2.22.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.4"
+  },
+  "actual_experiment_models_present": false,
+  "experiment_performance_claimed": false,
+  "config": {
+    "experiment": "curriculum_vs_direct_v1",
+    "experiments_root": "experiments",
+    "total_steps": 1000000,
+    "train_seeds": [
+      22,
+      42,
+      123
+    ],
+    "direct_max_depth": 10,
+    "curriculum_stages": [
+      {
+        "max_depth": 2,
+        "steps": 200000
+      },
+      {
+        "max_depth": 4,
+        "steps": 200000
+      },
+      {
+        "max_depth": 6,
+        "steps": 200000
+      },
+      {
+        "max_depth": 8,
+        "steps": 200000
+      },
+      {
+        "max_depth": 10,
+        "steps": 200000
+      }
+    ],
+    "hidden_sizes": [
+      256,
+      256
+    ],
+    "learning_rate": 0.0001,
+    "optimizer": "adam",
+    "loss_function": "smooth_l1",
+    "replay_policy": "retain",
+    "epsilon_schedule": "global_linear",
+    "gamma": 0.99,
+    "batch_size": 128,
+    "replay_capacity": 100000,
+    "learning_starts": 1000,
+    "train_frequency": 4,
+    "target_update_steps": 1000,
+    "gradient_clip": 10.0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_steps": 150000,
+    "max_episode_steps": 30,
+    "eval_max_steps": 100,
+    "success_reward": 1.0,
+    "step_reward": -0.01,
+    "device": "cpu",
+    "torch_threads": 2,
+    "deterministic": true,
+    "reset_attempt_limit": 1000,
+    "log_every": 1000,
+    "checkpoint_every": 100000,
+    "evaluation_every": 100000,
+    "evaluate_initial": true,
+    "eval_max_depth": 15,
+    "eval_cases_per_depth": 1000,
+    "development_cases_per_depth": 64,
+    "eval_seed": 900001,
+    "development_seed": 800001,
+    "enumerate_walk_depth": 3,
+    "walk_enumeration_cap": 100000,
+    "unique_draw_attempts": 200000,
+    "exhaustive_max_depth": 3,
+    "exhaustive_state_cap": 100000
+  }
+}

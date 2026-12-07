@@ -1,0 +1,145 @@
+{
+  "config": {
+    "experiment": "curriculum_vs_direct_v1",
+    "experiments_root": "experiments",
+    "total_steps": 1000000,
+    "train_seeds": [
+      22,
+      42,
+      123
+    ],
+    "direct_max_depth": 10,
+    "curriculum_stages": [
+      {
+        "max_depth": 2,
+        "steps": 200000
+      },
+      {
+        "max_depth": 4,
+        "steps": 200000
+      },
+      {
+        "max_depth": 6,
+        "steps": 200000
+      },
+      {
+        "max_depth": 8,
+        "steps": 200000
+      },
+      {
+        "max_depth": 10,
+        "steps": 200000
+      }
+    ],
+    "hidden_sizes": [
+      256,
+      256
+    ],
+    "learning_rate": 0.0001,
+    "optimizer": "adam",
+    "loss_function": "smooth_l1",
+    "replay_policy": "retain",
+    "epsilon_schedule": "global_linear",
+    "gamma": 0.99,
+    "batch_size": 128,
+    "replay_capacity": 100000,
+    "learning_starts": 1000,
+    "train_frequency": 4,
+    "target_update_steps": 1000,
+    "gradient_clip": 10.0,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_steps": 150000,
+    "max_episode_steps": 30,
+    "eval_max_steps": 100,
+    "success_reward": 1.0,
+    "step_reward": -0.01,
+    "device": "cpu",
+    "torch_threads": 2,
+    "deterministic": true,
+    "reset_attempt_limit": 1000,
+    "log_every": 1000,
+    "checkpoint_every": 100000,
+    "evaluation_every": 100000,
+    "evaluate_initial": true,
+    "eval_max_depth": 15,
+    "eval_cases_per_depth": 1000,
+    "development_cases_per_depth": 64,
+    "eval_seed": 900001,
+    "development_seed": 800001,
+    "enumerate_walk_depth": 3,
+    "walk_enumeration_cap": 100000,
+    "unique_draw_attempts": 200000,
+    "exhaustive_max_depth": 3,
+    "exhaustive_state_cap": 100000
+  },
+  "suite_sha256": "7a517c1196d1bd83e465ccd272ef33c00285c40ce4d41ec62bdcd1c7c0588c3f",
+  "suite_path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\evaluation\\fixed_eval_states\\test.json",
+  "split": "test_posthoc",
+  "measured_models": 60,
+  "missing_model_evaluations": [],
+  "stored_checkpoint_inventory_models": 60,
+  "original_final_trace_checks": [
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "available": true,
+      "compared_cases": 14320,
+      "mismatch_count": 0,
+      "mismatch_examples": [],
+      "original_summary": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json"
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "available": true,
+      "compared_cases": 14320,
+      "mismatch_count": 0,
+      "mismatch_examples": [],
+      "original_summary": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json"
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "available": true,
+      "compared_cases": 14320,
+      "mismatch_count": 0,
+      "mismatch_examples": [],
+      "original_summary": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json"
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "available": true,
+      "compared_cases": 14320,
+      "mismatch_count": 0,
+      "mismatch_examples": [],
+      "original_summary": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json"
+    },
+    {
+      "method": "direct",
+      "seed": 22,
+      "available": true,
+      "compared_cases": 14320,
+      "mismatch_count": 0,
+      "mismatch_examples": [],
+      "original_summary": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json"
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "available": true,
+      "compared_cases": 14320,
+      "mismatch_count": 0,
+      "mismatch_examples": [],
+      "original_summary": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json"
+    }
+  ],
+  "selection_rule": "No model chosen on test results; original final remains 1M. Peaks are descriptive only.",
+  "uncertainty": "mean/sample std/95% t CI across 3 training seeds; not independent state draws; small n",
+  "plots": "measured checkpoint grid only; no invented observations, missing cells masked; marker connectors only visual guides",
+  "macro": "equal weight per walk-depth rate; micro weights actual case counts; BFS not pooled",
+  "collapse": "intervals refer to available 100k-step snapshots, not exact onset time or causation",
+  "q_error": "only Q(correct immediate terminal action)-1 is a known value error; wrong action Q is not compared to its immediate reward as a value error",
+  "training_performed": false
+}

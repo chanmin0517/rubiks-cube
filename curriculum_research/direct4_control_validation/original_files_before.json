@@ -1,0 +1,1270 @@
+{
+  "files": [
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\latest.pt",
+      "sha256": "2cbc72c21258d269950b270b265d3b149d13d5ca9e81356b65e8c0e700a403cf",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_100000.pt",
+      "sha256": "f10895b8d84d9a0b45a6ae3d59b75f65e5ed02aac59590e6a38f32f01753a943",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_1000000.pt",
+      "sha256": "2cbc72c21258d269950b270b265d3b149d13d5ca9e81356b65e8c0e700a403cf",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_200000.pt",
+      "sha256": "f363d734789fa379cc8f11499a76ca6ba4fabfca32730dfed149ac3ef02335bf",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_300000.pt",
+      "sha256": "3111d37e4ccec4ca4b00baf4a58b37cf4f569d96c7dc87ed10af4ad7ca520f74",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_400000.pt",
+      "sha256": "5c73aacee81ba67aa765d6976942d4821d4c0745f338b2711fbc36ab853605c0",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_500000.pt",
+      "sha256": "a214971d566417335fbe388bf9b186044223ecf89263b5a8af4b5895bd949605",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_600000.pt",
+      "sha256": "16afa2d3f7ae77b817b42efbca7aa1279beb359c18a2a81d5881a904f1d021ba",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_700000.pt",
+      "sha256": "4baa47297e7e502774e76e88e4c3a14cd7db301adf5e0215bd1ee6f6eac1011f",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_800000.pt",
+      "sha256": "4eafd92d4eb4a896630eb06fb74d1414b400b52c55b477f511a158b2bd791597",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\checkpoints\\step_900000.pt",
+      "sha256": "3651cf2bc46679cae3328529a0e842ff22e96d8a1016ae251b1e4f80b37c70d7",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\config.yaml",
+      "sha256": "17990f68208e9b12c36fcc7dd1a34e7549cf1ebea193d35bb527d920909cf772",
+      "bytes": 1219
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_0.json",
+      "sha256": "561c752e1eada48b21670687fd3c3b648760b3950a4a31981b348f69a2adc222",
+      "bytes": 8914
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_100000.json",
+      "sha256": "25a0f098051c38b01e634bc585a94a1001f9355ba71b147dff870959916932f5",
+      "bytes": 9114
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_1000000.json",
+      "sha256": "25e7b675f9468a724a4c21cdf38d3899e38f6637229463468c42e2a4776700ec",
+      "bytes": 9071
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_200000.json",
+      "sha256": "694645fb9e122e19dc257c4253885602798e478b77fc3718a3d740ede373ebac",
+      "bytes": 9042
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_300000.json",
+      "sha256": "ff1e6357148cdc07abc14eee562193ebed61968102307cc3b9150c3852ba0e92",
+      "bytes": 9038
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_400000.json",
+      "sha256": "99080f8a0accb05b59922d3d20d6d96b28becfcf29bdcf6f4a1deb0a9c230632",
+      "bytes": 9042
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_500000.json",
+      "sha256": "49c004d8a060e81d7d54630cc7f8b03feb0aa9e555fef96c46d15e0195596aff",
+      "bytes": 9050
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_600000.json",
+      "sha256": "498fb0f26a44991ea1c4af7606396215fe109817e2bdbe52a5a6344b9d6431b2",
+      "bytes": 9059
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_700000.json",
+      "sha256": "75a318b4dfe04892b2cf78e5568766c8c2f3f2a1a578bffbd68d325fbaa2d9e5",
+      "bytes": 9023
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_800000.json",
+      "sha256": "33cc9e92fef913867a6cfa3794f9ab30235a4c05a00425921930b320552b5dca",
+      "bytes": 8991
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\development\\step_900000.json",
+      "sha256": "268bda1d0c7dbcf435fb92d3737506bfaa00b6b6cbf623eedc8e4119b19c353b",
+      "bytes": 9020
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\evaluation\\test_step_1000000_7a517c1196d1\\cases.jsonl",
+      "sha256": "35e14b8562a74208b73d320baa62293bc358222c3273d4dd69e44666ad93ce6a",
+      "bytes": 7439769
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\evaluation\\test_step_1000000_7a517c1196d1\\depth_metrics.csv",
+      "sha256": "aabb001a159302ee68a00b641091fc1af8a60bc59df52b3a08d9b79f61ce3a34",
+      "bytes": 1761
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json",
+      "sha256": "40a5680839fd369be4f7c9eea85df1673ce617fc109c187b57bdb5ab2d0d707e",
+      "bytes": 10484
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\logs\\session_000\\episodes.csv",
+      "sha256": "1e6c31d01a00a45cb2566e3c7b311e01b181c57d7bd00b743d0f80a6a290dc12",
+      "bytes": 7157574
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\logs\\session_000\\progress.csv",
+      "sha256": "e4fc94b7b5fdabcfcb9f3f04c3f14147a1062cd529d644ad890c077d83120b02",
+      "bytes": 93837
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\manifest.json",
+      "sha256": "6e1c96f6cd4faf175a2322efd3d30d48e014add5275cf2dc9d9fb57145b332ef",
+      "bytes": 948
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\status.json",
+      "sha256": "7d3a7f2676739207006e12ca45995a76994d9097c3482ecd5bd30f9c29da5851",
+      "bytes": 378
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_123\\tensorboard\\session_000\\events.out.tfevents.1796386094.DESKTOP-CL6KUBQ.16736.0",
+      "sha256": "aeb037ab525d26b2bcbd7fb36ad473dc463244ed3add50eaae7358f469758e4d",
+      "bytes": 19378865
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\latest.pt",
+      "sha256": "34c6cae16dda2ee36d558d8593ebee0097f7db6de439912c0726cc74e0666319",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_100000.pt",
+      "sha256": "9d78dae9dbb05c8fbb142d95dd9854e01eef0195c22b89dcd3c804655b08267d",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_1000000.pt",
+      "sha256": "34c6cae16dda2ee36d558d8593ebee0097f7db6de439912c0726cc74e0666319",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_200000.pt",
+      "sha256": "2c0a0e61779c032e012d12651527bbc02b597aa74cc5e6499fa51c94bc0a985c",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_300000.pt",
+      "sha256": "fb734cae2e5f5bb151aa7bae0144beb42da2a90fab89ffb975d66543534ea8b5",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_400000.pt",
+      "sha256": "e045fb7d6281b88171326046990d6b22baedc34299e0a2583ed1c61404c5100c",
+      "bytes": 14566775
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_500000.pt",
+      "sha256": "cb6ca2d8b766ac1a470eea473fef3d22fa22d39e0d8d4d9cd06d0c5b852ca623",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_600000.pt",
+      "sha256": "e4622590cd573618305c606fdbfa8e8e1f8eb2d74acc07ebd0d82d910443df1b",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_700000.pt",
+      "sha256": "b6af047617de683584a5834f604e0d4ab4c78a514479f88c3939b4b07cce5b0f",
+      "bytes": 14567031
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_800000.pt",
+      "sha256": "3b12a3dad83b930958b60ffb486632dd843a8aaedb75d1ce9ca838ee93fbaec6",
+      "bytes": 14566775
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\checkpoints\\step_900000.pt",
+      "sha256": "10700f603090d2b5794ffcfc742bc6592933d762461c06d1023f653a38b08a3c",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\config.yaml",
+      "sha256": "17990f68208e9b12c36fcc7dd1a34e7549cf1ebea193d35bb527d920909cf772",
+      "bytes": 1219
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_0.json",
+      "sha256": "cb2299f93f6b4bffed522d38ed4c959f5ffd3bfceb6019ab94b9f1ef3412c218",
+      "bytes": 8976
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_100000.json",
+      "sha256": "db56fee362a524f7a4ba1f8238d0d9668dd8b4478486848816e4aeca4d406a51",
+      "bytes": 9015
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_1000000.json",
+      "sha256": "213d1888d643abfaaa544dd578d221101e3fee95ec4e71a32795a6138cb199a8",
+      "bytes": 9076
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_200000.json",
+      "sha256": "f992603fb6a80aab62464f557b4cffaf9e92f912139740fac18ba316bed305f2",
+      "bytes": 8984
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_300000.json",
+      "sha256": "b931d1be14741fdbd53e67d2ae9efe59495bfcaccb51edbc875f93ef951d07de",
+      "bytes": 9014
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_400000.json",
+      "sha256": "40fa5262c4228a707efc5a821079415aee80bb3fdbbd40c3409a095a26ac1b0b",
+      "bytes": 9000
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_500000.json",
+      "sha256": "d4bb3f4ef6145519e9de0338ff3a2cebc906f2fc0d1e8c37a3e4c19df5c79c12",
+      "bytes": 9033
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_600000.json",
+      "sha256": "296744295aede515ccef6f43c50a42f3a7f7fc02028acdd8702c11fc03ea198d",
+      "bytes": 9093
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_700000.json",
+      "sha256": "d58e261d849d3e4c4189653bf1502d7bba96e06f10163c03e11e3c5453289101",
+      "bytes": 9057
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_800000.json",
+      "sha256": "b4425364dd40361cd781bf6b39b6a10a3cef33abae86fb678505f050bf2e55b0",
+      "bytes": 9028
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\development\\step_900000.json",
+      "sha256": "0cb4ad2eaa74c4179031735794a967d85083539a3706ff8ed08fcef1292800c3",
+      "bytes": 9039
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\evaluation\\test_step_1000000_7a517c1196d1\\cases.jsonl",
+      "sha256": "d51d73feb31e06e2a474e75575270c06d1f90374fff4323b5e48dcbceedbbfb6",
+      "bytes": 7320416
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\evaluation\\test_step_1000000_7a517c1196d1\\depth_metrics.csv",
+      "sha256": "1158a8cf4bef00e149cb7c72fefe05417a2df4ca64d249c81bd9c0dee2703137",
+      "bytes": 1770
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json",
+      "sha256": "3a17f2ee2310927d01e8297f5a3dfac6ccb8252bfc54ab648ab72743527e4ba7",
+      "bytes": 10502
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\logs\\session_000\\episodes.csv",
+      "sha256": "0580cd0b1e84d932dbdd1dc60b59773f85ee8e48db516d5ac413fc3aa9d50187",
+      "bytes": 6329034
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\logs\\session_000\\progress.csv",
+      "sha256": "d8a9ce4896cdb0597873676fce94a994ae15c8fe3c5bb17cef1e8e9dfd995282",
+      "bytes": 66856
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\logs\\session_001\\episodes.csv",
+      "sha256": "520dbb8f7c3347ead1ed2e4db99abed05b4d9b4da88ea92d4a343a4502770d3c",
+      "bytes": 1002426
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\logs\\session_001\\progress.csv",
+      "sha256": "18b7a24c0f30db53235a50f63ae31ac2e17820079e5b3e5df0e3a4ddf1566083",
+      "bytes": 28795
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\manifest.json",
+      "sha256": "c87b7dfd7676f2350c4f93312cbed5afa3528acd1f71c0c9b8c574dd381d710f",
+      "bytes": 948
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\status.json",
+      "sha256": "604f73d76262629bfff68c56635709da25c08002bc452d35e3e36919d698e08e",
+      "bytes": 378
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\tensorboard\\session_000\\events.out.tfevents.1796378295.DESKTOP-CL6KUBQ.26280.0",
+      "sha256": "3f406e413c91b9176475ca952257884d1f8a60d4d0f4267bb2d9963cd5565a35",
+      "bytes": 17494904
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_22\\tensorboard\\session_001\\events.out.tfevents.1796379332.DESKTOP-CL6KUBQ.4348.0",
+      "sha256": "68326e2523af1632f3c30e6e71b00a5e49fe92d903cbadb5a5efadf828262bb0",
+      "bytes": 2363809
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\latest.pt",
+      "sha256": "bafece649385e7af0585c687611f5ab4feda9c57387decbbd1e5e0aa103cd050",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_100000.pt",
+      "sha256": "403b74503c2a4da59f5f5fa63d041553966a4362e970d54f1f33a734fbca3338",
+      "bytes": 14567031
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_1000000.pt",
+      "sha256": "bafece649385e7af0585c687611f5ab4feda9c57387decbbd1e5e0aa103cd050",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_200000.pt",
+      "sha256": "f09a821e660f36aa3efeaaea4cc4be931120f3fc990c8bb37bbe295311009436",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_300000.pt",
+      "sha256": "d40e0d658ff0cec1e0f86c0ff9cbd6968d7eac9dbb022fc995b58d8bd61a7f7d",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_400000.pt",
+      "sha256": "789547e1b92fdc54ed57a5167dee2d919d9a63792070b22e9350fd8f35149dca",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_500000.pt",
+      "sha256": "c32d3cd439557ebe35e6fcb61eaa9603c6b0eda73bffdfd0848305fc5afcf8ce",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_600000.pt",
+      "sha256": "ebe71f4f6df2397fc56178bda9f5a817722ff8966dc2d746492f0d2bc8f3d098",
+      "bytes": 14566775
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_700000.pt",
+      "sha256": "63a382e774b74948755f5be78d9ce16096726531a06cea3691e125402a98fe0c",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_800000.pt",
+      "sha256": "d1f80f82b40c32312025abf7c8aa9f644d2fa8259514bee80d50cf5926818769",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\checkpoints\\step_900000.pt",
+      "sha256": "f0ff9562ba199bdfae18c8543b2e01717dcc8f47f404bb87135b63dae1bba9ea",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\config.yaml",
+      "sha256": "17990f68208e9b12c36fcc7dd1a34e7549cf1ebea193d35bb527d920909cf772",
+      "bytes": 1219
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_0.json",
+      "sha256": "c25c71594244c8a999580b7d8d9f77fbc5c0639c43346857fc3642fa8643d2ba",
+      "bytes": 8969
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_100000.json",
+      "sha256": "ed8bc56c2b6652d14cb176efdab8a696f9a45252fdb69e5097563947b37111d3",
+      "bytes": 9035
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_1000000.json",
+      "sha256": "ab534871f65d84c0aa27afbf63144b3e94b1e8caf5990b76255426e8cffe4021",
+      "bytes": 8974
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_200000.json",
+      "sha256": "9581970bd8ce4f59a3b3dc66b9de6ae7846d987cb96f388ea9d6d68ea63e08f5",
+      "bytes": 9034
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_300000.json",
+      "sha256": "eaaaa6ae3934093125c97a7fb702bab99c8c25bc4c6164a9dda6beec3dc2b03f",
+      "bytes": 9020
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_400000.json",
+      "sha256": "a9569f90c07f4e038826d00a57d216625a9097c5a7e54b487c2c52627c740869",
+      "bytes": 9056
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_500000.json",
+      "sha256": "e6477dac49c63ee4e04f0497f0e61a6b2ab10e489a2f8009d650a984fb13a58e",
+      "bytes": 9092
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_600000.json",
+      "sha256": "0dbae00bc0975b579ab9aa00dc3b21d0549fc2460abf8e3be85edc40c0ec5372",
+      "bytes": 8985
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_700000.json",
+      "sha256": "25bd509d554d1dc3f92e4b01cc7f9efe2f2b435df291d52c7e9986a33fa94c62",
+      "bytes": 9067
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_800000.json",
+      "sha256": "80fbeae091c2337944938bb1949a53571c2c9f3c3ead712f30125c2b91029b5b",
+      "bytes": 9113
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\development\\step_900000.json",
+      "sha256": "a12f350e8f40bcd830855abad5b07f2002a1fdf9f20b84195eaa51716aee690f",
+      "bytes": 9054
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\evaluation\\test_step_1000000_7a517c1196d1\\cases.jsonl",
+      "sha256": "c90c3b761556d7c7c798306366f3fc12904d9494cbc766da3bdf44a1392714b1",
+      "bytes": 7516782
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\evaluation\\test_step_1000000_7a517c1196d1\\depth_metrics.csv",
+      "sha256": "75cd6864c4c356510a04b5bdca6e7f7690d680b92fcd742a9ca1aef6e4e722ac",
+      "bytes": 1752
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json",
+      "sha256": "6a0e2b2b91aa4d6a8958a3ba63453d44a7f0f4abdd9388261f2a2e9cd07437f7",
+      "bytes": 10473
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\logs\\session_000\\episodes.csv",
+      "sha256": "1c5fcf08b2b22e28e94fb809ef98a1ff611bf041bb3ae3e2b08dec8f78141d40",
+      "bytes": 7183174
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\logs\\session_000\\progress.csv",
+      "sha256": "3bb4e8a615a34001738cbd83dcad69a3fd3475d947ef1d214fc8b90ad5cd9723",
+      "bytes": 93843
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\manifest.json",
+      "sha256": "e400be50a291ca2745a6506390da16960cf5a229933795bb01b3515f3f49947e",
+      "bytes": 948
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\status.json",
+      "sha256": "9995fe0bb3969db7bc568d190c24c1e2be853c61531141e86c6fb927da537878",
+      "bytes": 378
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\curriculum\\seed_42\\tensorboard\\session_000\\events.out.tfevents.1796380239.DESKTOP-CL6KUBQ.22484.0",
+      "sha256": "d3693eae05246c940440553155181ffca830996bd7a3998b25c337b9947f3b86",
+      "bytes": 19454517
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\latest.pt",
+      "sha256": "1ea3ce56c95f5f23a5c656facd84eca3ff59e3336cc64993062afcdcd2a2530e",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_100000.pt",
+      "sha256": "f32e68ca0509c1a5bf38fb62c8e41f0724d324169e679e0a55d2e6bea28dbd5c",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_1000000.pt",
+      "sha256": "1ea3ce56c95f5f23a5c656facd84eca3ff59e3336cc64993062afcdcd2a2530e",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_200000.pt",
+      "sha256": "ca8532069c54bde46fdd9a9ce5a562ee999176d7696c5e89df5e88a08c6906ee",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_300000.pt",
+      "sha256": "796e9bc0ef8fc28a22a231b5efaaa6d8b8c3f0b7d66470e0367fd7cad90ef572",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_400000.pt",
+      "sha256": "93ea74c8fb6398955316ce868c188f1fc4b6eeff9f4e21adb65123626bc1103e",
+      "bytes": 14566775
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_500000.pt",
+      "sha256": "4675f8931e8e55e12a52e13ebe665bcda7a42af829365774943df0c3c5bb0553",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_600000.pt",
+      "sha256": "43f8f51615f82df23e59071e8727251017dc6dc2099ba50bdbf92a3f27fb1416",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_700000.pt",
+      "sha256": "14a2d8d267e359cc6014a517f9679cedeab6ce6697835c733a99ac72b5055753",
+      "bytes": 14566839
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_800000.pt",
+      "sha256": "62736839c36699663c1a888499bee55fa8669af0059198bb319f03e1321afa22",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\checkpoints\\step_900000.pt",
+      "sha256": "027a2d83b37f14c13345baa017deaad90b5b2ce06cbef066a6c0e6fc6a9952b9",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\config.yaml",
+      "sha256": "17990f68208e9b12c36fcc7dd1a34e7549cf1ebea193d35bb527d920909cf772",
+      "bytes": 1219
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_0.json",
+      "sha256": "e3c6b56f72fd3f32e1afdb9978190796002934ba77bac7535890306013ff0fbd",
+      "bytes": 8894
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_100000.json",
+      "sha256": "ad5cf2f13e91ede3e1bd2a3833accca5598bf6982eaefad41e922ec262719374",
+      "bytes": 9057
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_1000000.json",
+      "sha256": "16067100f5c0cf9dc499ab1957f20ad39c393d798c864815a27c12db011d5b86",
+      "bytes": 8885
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_200000.json",
+      "sha256": "27ce1692598aef1ff2db08b8c22a2a089f91aabc612eaeab6a60c9259a1fd939",
+      "bytes": 9033
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_300000.json",
+      "sha256": "84c2281b06a60eb8a3d2f1f37316c181ebc4b0fed6a089cc5b94592bd7b0a1a0",
+      "bytes": 9018
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_400000.json",
+      "sha256": "b5d042dcc949345319d727725a326fe84faeff3d3efc5efa4ac43efc8b76746c",
+      "bytes": 9081
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_500000.json",
+      "sha256": "2a2a5475944468451a795d02c778194966f5d3dc6921f60f0e5db092d031a8c4",
+      "bytes": 9038
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_600000.json",
+      "sha256": "1205f3078ec9b336c31805cf401225c020f64d94c191255e5fb4d54cadfef58d",
+      "bytes": 9123
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_700000.json",
+      "sha256": "b8ba72e8e2b71df5f355d6329588627e4d708ead45cdcad63af6e975e3550498",
+      "bytes": 8851
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_800000.json",
+      "sha256": "b4cfdb3b492788070680f6a805408645d9f929d419baeb7dfdb26d4777095f14",
+      "bytes": 8895
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\development\\step_900000.json",
+      "sha256": "545a3020793647728a7e0cb685c97ae18fb0cfe29c4b6e7e2c0176d15cf771ce",
+      "bytes": 8884
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\evaluation\\test_step_1000000_7a517c1196d1\\cases.jsonl",
+      "sha256": "a01d4536a092761d7a31a6f767af01429b690b8ccc6b984e3b01005f8d05885c",
+      "bytes": 8604142
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\evaluation\\test_step_1000000_7a517c1196d1\\depth_metrics.csv",
+      "sha256": "a9a121f44fec29ec12bbe663154f335fda1ef708af49ba71c57df1adc82bf5fd",
+      "bytes": 1376
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json",
+      "sha256": "5b95a1967583f77c0db5e1c6ce6d89e7e1f2e8bf18a394063d2dc21f67a52b75",
+      "bytes": 10136
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\logs\\session_000\\episodes.csv",
+      "sha256": "d8215a1ae525366858ddfd2cbfae598a139186aefa9b0bc95cd7e01599608e0f",
+      "bytes": 2496511
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\logs\\session_000\\progress.csv",
+      "sha256": "2e08ba3289d951a2b428df85b3a872692789a5fc538a15310fbe6b183cf98c9a",
+      "bytes": 95297
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\manifest.json",
+      "sha256": "3b15edc24088b590c9044c7cac3cc889964e25e07df247cc9f7dd0ff6b033885",
+      "bytes": 944
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\status.json",
+      "sha256": "032737f09ab8b6edff488e094443ca9a41bf3addf35238bbcd16ba123e6e39db",
+      "bytes": 368
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_123\\tensorboard\\session_000\\events.out.tfevents.1796377415.DESKTOP-CL6KUBQ.4116.0",
+      "sha256": "dc2317ef7d1a94e19d7b6d3fbbdef0db7cbe1aaf5fb0af5781ffa89ea068c630",
+      "bytes": 5518321
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\latest.pt",
+      "sha256": "55c6b47ec4b7325930e8610763d47045ee4e49d951c23c2473d5a137dd92303c",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_100000.pt",
+      "sha256": "e5099d101342e0f439239a36ba9b3d3b928e23a3cfa107efbca230abb679ff1d",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_1000000.pt",
+      "sha256": "55c6b47ec4b7325930e8610763d47045ee4e49d951c23c2473d5a137dd92303c",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_200000.pt",
+      "sha256": "8a9eebbe9ba44d61a00443e2445df2959fc78727362dd64adda13dfd5b5cd85f",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_300000.pt",
+      "sha256": "ae0434aade4bcc1c8c96c65499fe78bde26bec33fc5805a3b2d55017e9393e88",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_400000.pt",
+      "sha256": "c4d1ea14296c72137501262f8d5fd8a0d0377708221f14d80760960a84011865",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_500000.pt",
+      "sha256": "d5ba0f55119c44ebb7f5bcd33ab3071e8cec450bbec0be8692c6d73306e2eed4",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_600000.pt",
+      "sha256": "8437af9079b86821746b01478a275013b1edee04f13668bb5e435c28fb28a954",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_700000.pt",
+      "sha256": "b8522d96713a8868cd8aab667889ed4454bcfbe4d8139140c137c4676dfabb69",
+      "bytes": 14567031
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_800000.pt",
+      "sha256": "baf2279d6aa10d637a508093fde20f8c5f5682c0861970b3f3661e4d82a27484",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\checkpoints\\step_900000.pt",
+      "sha256": "eb5bdb21990533249dcc1d734830224abc3b4438d957f6a4047b733868ca9b1d",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\config.yaml",
+      "sha256": "17990f68208e9b12c36fcc7dd1a34e7549cf1ebea193d35bb527d920909cf772",
+      "bytes": 1219
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_0.json",
+      "sha256": "cd83a037fb0ebf8ad6081d0795c2548510866fdaffe8a0405e4c6e5fe188c9f2",
+      "bytes": 8957
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_100000.json",
+      "sha256": "16446a08e3fb627a8f6e8d6bab69046473e2c28b3a42434d021af50b34d264cc",
+      "bytes": 8901
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_1000000.json",
+      "sha256": "d4a486916776e6ec7febd1605326494e441c99d10c680ffa21fa13a534fa30c7",
+      "bytes": 8877
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_200000.json",
+      "sha256": "fba7a733f0804c2f0cd8b84e223eb93272d99a137f6d896b3dbdc4ea764985e5",
+      "bytes": 9145
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_300000.json",
+      "sha256": "f46846485b2fd885a0417136ed3e01c11f2c60109eb37ab0c6633812e86f5a61",
+      "bytes": 9087
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_400000.json",
+      "sha256": "38eb2adb20df035d60074ccfee1bae8ac48ac07dbb8ed12206d31ef549345483",
+      "bytes": 9019
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_500000.json",
+      "sha256": "50956e007989af129cec673ee79eecc1a04ad0fe63fda14e54f1559ebf2aba4d",
+      "bytes": 9066
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_600000.json",
+      "sha256": "2170a279d7571a0c3963271a7429bb139d9d75daf00db1d622194189313d8d45",
+      "bytes": 9105
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_700000.json",
+      "sha256": "abbc79d8fa5a2e3122961c0de5982cce98b61e19a4aa81b1f4b7fe64cc7b1c06",
+      "bytes": 9087
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_800000.json",
+      "sha256": "5acffb00e59a6b74fd9f6bb61a9a5bf4da5580773badb4e8ca79135c09991be2",
+      "bytes": 8866
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\development\\step_900000.json",
+      "sha256": "83a751f560da748e1b4e1fa5a5018e5d677bf8643c79de8c475231d2f631f968",
+      "bytes": 9070
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\evaluation\\test_step_1000000_7a517c1196d1\\cases.jsonl",
+      "sha256": "d4a5849e18875737cf7c16989ea92aad4d750d797f9ff61ee34ac6b28ed804f1",
+      "bytes": 8593705
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\evaluation\\test_step_1000000_7a517c1196d1\\depth_metrics.csv",
+      "sha256": "26172f434fba1911df30a4f6c8fdf05c4249760c1a538849e8b291179cc84cb6",
+      "bytes": 1316
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json",
+      "sha256": "f3bc8e34b88b820ad29483532d125412455d64bccdcce8ae8ea4826867c8eeca",
+      "bytes": 10075
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\logs\\session_000\\episodes.csv",
+      "sha256": "cc239b3be564d0f23c5e4d469e95a8cc38552ef0f3afbdf76713d4060ccfcc31",
+      "bytes": 2520935
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\logs\\session_000\\progress.csv",
+      "sha256": "9cd2e4f12430dafb27ea2f81b4b13a53612f88890e256aec0dd79046fb383a85",
+      "bytes": 95255
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\manifest.json",
+      "sha256": "f5fe7b6fa5cd1778156fc9da27a8aec2ca48956fbb1b3227bcda40bd8cb919a0",
+      "bytes": 944
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\status.json",
+      "sha256": "576119cf99c968406f68c495f359f5b8eb770b2aac17d2e656202884360d61dc",
+      "bytes": 368
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_22\\tensorboard\\session_000\\events.out.tfevents.1796375477.DESKTOP-CL6KUBQ.25932.0",
+      "sha256": "007b700ea299e0c0692cc2235993a8bab54f529cffae0ad26af1ad321ff7f0ec",
+      "bytes": 5591491
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\latest.pt",
+      "sha256": "05a44383ede1a4a78e0c3dddb580c8bc0149e9621de334625b229f4a42ad65b9",
+      "bytes": 14566775
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_100000.pt",
+      "sha256": "518e50afa8bf611f31714c1c4e4aa1ce4ad3dde1cd0fcfa8ecb20e7f991ed69b",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_1000000.pt",
+      "sha256": "05a44383ede1a4a78e0c3dddb580c8bc0149e9621de334625b229f4a42ad65b9",
+      "bytes": 14566775
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_200000.pt",
+      "sha256": "73cddefdc7e45e25a08b18437ee958da69b59f233449a3d987cffd98f8d21cd2",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_300000.pt",
+      "sha256": "77bff0d3d54d119b71575bb85578ccdcddb832d7d638a94823a069eeefb31a63",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_400000.pt",
+      "sha256": "8f8c6963c94181b81702afdf8202c5c0b4a7d54294ee5cd3f9e2c3c815b5ab60",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_500000.pt",
+      "sha256": "bc7a2375217a8c9de5bcfc409ce581ccb1a4a6804e3a821657a22fc85c8985fa",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_600000.pt",
+      "sha256": "44ce119023d1259fc51c7081c8f74b615f296de9933b3a338d3ae528f484f998",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_700000.pt",
+      "sha256": "b5804bdd55af1f16381a263878ca15f16b9dd3e3f108bea143c98b6d1e727baf",
+      "bytes": 14566903
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_800000.pt",
+      "sha256": "d5f0b8fa452c17054fe52067eceefb700ac09e5ead54b11d03e925714d5add3e",
+      "bytes": 14566967
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\checkpoints\\step_900000.pt",
+      "sha256": "f9c1b0e7d303986888efb3eee7f7ccc6905049c608c744ed823b8b4257154905",
+      "bytes": 14567031
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\config.yaml",
+      "sha256": "17990f68208e9b12c36fcc7dd1a34e7549cf1ebea193d35bb527d920909cf772",
+      "bytes": 1219
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_0.json",
+      "sha256": "6865e70e72ac3359f2f8c26816642834e8a8fa4400ca21704c944a2cb6e307b0",
+      "bytes": 8949
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_100000.json",
+      "sha256": "9978f74235e4cb280d0dc942ad1822440ae14b4868f367b07465fea0174ad969",
+      "bytes": 9048
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_1000000.json",
+      "sha256": "3aa9dfefb5cde928761353ec940293d8513925aae1afcf29cbeef8cee5c92e4d",
+      "bytes": 8870
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_200000.json",
+      "sha256": "1ccf44f89cf204246cd3ea0f936c3b1514875a0c9df9971c972fcf1a3fa413f9",
+      "bytes": 9068
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_300000.json",
+      "sha256": "35683453c870f69352385eb43cf8ee1a676cbbd44b477f83d31b98961bfb79c5",
+      "bytes": 9057
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_400000.json",
+      "sha256": "9e5c137274c208cf09ed0c91f7b4b1d5aa04b392f69fedb42b3dcca5aba63ad6",
+      "bytes": 9059
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_500000.json",
+      "sha256": "21cbc1289f67021577568f82ce27cc9b2cf4a6c78c2d52515e3ddbf178fc802c",
+      "bytes": 9043
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_600000.json",
+      "sha256": "4a9ad8a97bfb4e8b6c332fc73dd0cf1fdcda63ca6cbec3168f71fd6fa82a73ab",
+      "bytes": 9135
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_700000.json",
+      "sha256": "433ade3e243fa8cbaea6992d9727ba2d42872593995051b766a621afbfa1fbf1",
+      "bytes": 9009
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_800000.json",
+      "sha256": "92ac02f5b7b83c1b6ec9431fb204450cefcec2c9ad2c1adf13b7711bd6ec136f",
+      "bytes": 8879
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\development\\step_900000.json",
+      "sha256": "fe73e39352c2745130f6bca1dce07b1ba218cc39161444ddc09b13591ce669f7",
+      "bytes": 8860
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\evaluation\\test_step_1000000_7a517c1196d1\\cases.jsonl",
+      "sha256": "f22c952f4bcd0a740dc8f7fc2ff77ed8221739268a77f714c3c8f2f97bfa5cc5",
+      "bytes": 8531942
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\evaluation\\test_step_1000000_7a517c1196d1\\depth_metrics.csv",
+      "sha256": "4d045ff1f1d8fd552bfa0462befba3fdabe8ebca924e199a6760f99bc7ea854d",
+      "bytes": 1349
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\evaluation\\test_step_1000000_7a517c1196d1\\summary.json",
+      "sha256": "92fad93c5924fb0afc37c8cfb06dec7c8d84cdd2461d73f5eeaf61cdb78b5671",
+      "bytes": 10108
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\logs\\session_000\\episodes.csv",
+      "sha256": "8b34488c6b487c24b205e91616abe04f6c599627accf591cae1cd66d0043f446",
+      "bytes": 2504768
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\logs\\session_000\\progress.csv",
+      "sha256": "2a69fa9c553a67e691a670c379d1176e28f42e882b9763a746c679a5b4d45071",
+      "bytes": 95124
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\manifest.json",
+      "sha256": "3222f2366ec2a3ca5ac738db53b6e62db18e171a96eff3a33ac323c40fbc558f",
+      "bytes": 944
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\status.json",
+      "sha256": "539a412d4b81e79a8996cf37ec4fd05b6cd257b69a633c015d6e5619e496b4d3",
+      "bytes": 368
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\direct\\seed_42\\tensorboard\\session_000\\events.out.tfevents.1796376516.DESKTOP-CL6KUBQ.18400.0",
+      "sha256": "4d0477fb002cdf189c7b2ef105b74c249a1dad01d6dd18f43b0849d9d44a1427",
+      "bytes": 5544237
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\evaluation\\fixed_eval_states\\development.json",
+      "sha256": "bc043947a167f690edd197a7eb4a68f55a392f8612fd47c42b6a48c56c315a60",
+      "bytes": 850298
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\evaluation\\fixed_eval_states\\test.json",
+      "sha256": "7a517c1196d1bd83e465ccd272ef33c00285c40ce4d41ec62bdcd1c7c0588c3f",
+      "bytes": 13276064
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\development_learning_curves.csv",
+      "sha256": "bc22d3c20a9e4c39b40b75feae35ef480746eea14f7586562dd3b836d4b78ac8",
+      "bytes": 285859
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\development_success_learning_curves.pdf",
+      "sha256": "bd12ed3d6890385672af297d01be9179260cdd82e1d987471c185eaba960bad0",
+      "bytes": 19853
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\development_success_learning_curves.png",
+      "sha256": "c70b2bc0cbae56b211d2d2ae5a89a655eb5d4954c1aa8a378e96776f6579da95",
+      "bytes": 330818
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_depth_comparison.csv",
+      "sha256": "8b2d1fd184f54419539e6847de0b40519c71df7d571c62f0f2cd39f461f85edc",
+      "bytes": 31074
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_mean_immediate_inverses.pdf",
+      "sha256": "f11c3178941bd2ec01db10956023569e876a7f4b8ca54f0656be0671a6559b29",
+      "bytes": 16229
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_mean_immediate_inverses.png",
+      "sha256": "4f2df22d7eec86c83fe4bc3c0214d8e82f273f4f7ea5d1f7a5852cba4dcae7bc",
+      "bytes": 60144
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_mean_repeated_actions.pdf",
+      "sha256": "7e368987a007a0e68ffd715577528eca7db52791d64c22919307a1603a120a98",
+      "bytes": 16921
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_mean_repeated_actions.png",
+      "sha256": "da7996795bbe403d5f208c78f75eb9875f076cceadf49dd23c8a8a8c0d3d58e6",
+      "bytes": 56308
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_mean_solution_moves.pdf",
+      "sha256": "b25f09912a393b27d185cbdbe0c3c45051ba6ccdda26cef674129d576331ed1b",
+      "bytes": 15160
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_mean_solution_moves.png",
+      "sha256": "1ec0f82d6e36117fb0ca146fe6accc8f7a81230036d0371420aab5d3b23aa0a5",
+      "bytes": 69945
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_mean_state_revisits.pdf",
+      "sha256": "ae0dfbfea23274fbca17c06bca6147b991b0d0ac247563a32542da8cc4c604a0",
+      "bytes": 17033
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_mean_state_revisits.png",
+      "sha256": "0ed6486fd9cf178009cea8b33212aa4d7ae0b097685f5293c19d3eef31c19897",
+      "bytes": 58926
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_revisit_timeout_rate.pdf",
+      "sha256": "6de9e1849f317a832a24426e7ffb9d614eaa23da1703ce06f28e1c003a7f6db1",
+      "bytes": 16699
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_revisit_timeout_rate.png",
+      "sha256": "845f936cee348d8362f284c9095df90859486055e3f59f46c9274e3dae3e3d88",
+      "bytes": 57281
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_success_rate.pdf",
+      "sha256": "012bdae92c5c493627175c9c987f682c3a3c605fbc651b9534eaefde2d1e1153",
+      "bytes": 16517
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_success_rate.png",
+      "sha256": "e08c81d61256c3b00cc9b2c99da635d175cada1f3296fe996107bb37f816ed81",
+      "bytes": 53258
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_timeout_rate.pdf",
+      "sha256": "e24e604c9a39891c91774ce3c43d414cd0f304c9570e37b4dab1c001af36954c",
+      "bytes": 16374
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_exhaustive_timeout_rate.png",
+      "sha256": "b3fbce33c67b125b372bded88444594a5d5c716ded6771e55c0c60bc29c206ad",
+      "bytes": 52315
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_mean_immediate_inverses.pdf",
+      "sha256": "9e9dc7d50b43952ca96af69a6e9c8cf024aa51fafe6e8f76bac1cd826aba7157",
+      "bytes": 17176
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_mean_immediate_inverses.png",
+      "sha256": "5132b543d4b48179e13384188a5136a351876d5e0b59711b4bfe109dd4e5f7d4",
+      "bytes": 89897
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_mean_repeated_actions.pdf",
+      "sha256": "e54eb8725e9c9ea09bf8de0f8e036de818b50a7072f142e6a2f46a5080e73e27",
+      "bytes": 18833
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_mean_repeated_actions.png",
+      "sha256": "cb725a01d89c723186b6fd992444350af1ee245a8d4bd2ca6f0be83168ee5aed",
+      "bytes": 104818
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_mean_solution_moves.pdf",
+      "sha256": "8922d12da9740ac7841be03aa421614efc5568e589f24099e7cf286d19d3b289",
+      "bytes": 18253
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_mean_solution_moves.png",
+      "sha256": "752ffc5649976afc06968e1fe114bdbe2848cee4cc9290e827eaa0133b4a4c13",
+      "bytes": 64122
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_mean_state_revisits.pdf",
+      "sha256": "7a9d01a6b487a328b207e7e6d5a304f9857e7d0276744aa1b33792937c5c0cd9",
+      "bytes": 17480
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_mean_state_revisits.png",
+      "sha256": "28d5733e125c3e721c271ed2c2f2ab66cc12660e399d4073da4cc37eb02d2b75",
+      "bytes": 79405
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_revisit_timeout_rate.pdf",
+      "sha256": "c8cc8d482163076cf8c059c4bc5c62472b5869b15c0b3e49f6ec4511177d2c9e",
+      "bytes": 17470
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_revisit_timeout_rate.png",
+      "sha256": "7624e4217d96d5001f07f43b2fb2ee71a0bca1136a141a35f94f022ba1acb605",
+      "bytes": 75916
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_success_rate.pdf",
+      "sha256": "eb176349ae3d69fa7423db1bc5829fb5ba48b0b38c79a40ac6ce6bfbf2e68876",
+      "bytes": 16366
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_success_rate.png",
+      "sha256": "69606ce23e24ebaf980c372806257593e36eb6bbc9eab21fa758b6abd7833760",
+      "bytes": 71569
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_timeout_rate.pdf",
+      "sha256": "40c775a70e0a1e3638bdb5548f9f904bf9c114a2692f0c557848e1c071da3b68",
+      "bytes": 17143
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\final_unique_walk_timeout_rate.png",
+      "sha256": "8ba71f934e115646afb72f557b3be097b73c46ec8d56746a0be05251b9bc7e48",
+      "bytes": 71266
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\in_vs_out_range.pdf",
+      "sha256": "4133cb80696bc0b811d256a779977b0b173d0d635c617680e1b52b3cb0c12a71",
+      "bytes": 12990
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\in_vs_out_range.png",
+      "sha256": "9d00f815d400bedc7f546432365d2289a5c2a48ceaa035c93f9a34424033c006",
+      "bytes": 41402
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\paired_success_differences.csv",
+      "sha256": "5c410c39494304fc581a16b7e6fa18c12b0e781e6d5fe75db49cce11387de43c",
+      "bytes": 1499
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\per_seed.csv",
+      "sha256": "dc187797fe0306eded93fbdbd319328e5b6b47287b0a364fa4095b03d01dd958",
+      "bytes": 10699
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\range_comparison.csv",
+      "sha256": "2607d76e298e5d7ee2cf5bbf082380a3300f105d26f18ee0156ecb59da232394",
+      "bytes": 317
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\ranges_per_seed.csv",
+      "sha256": "da9013b208d704e273cc1affde3eb68cd8ce95c258d569c7e69e5f752d28509c",
+      "bytes": 431
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\report_metadata.json",
+      "sha256": "c4d0c26f479955049053360d9e22e2eb8c59aa489fd92d04b841ed7890c74858",
+      "bytes": 592
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\reward_learning_curves.csv",
+      "sha256": "dc0c1313c9ddba5572a32403c34106473fe5d24e20ec928e64c1dea2e76f744d",
+      "bytes": 193135
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\reward_learning_curves.pdf",
+      "sha256": "ac8ca70d2d4ce97085781b21281d4aeb82908c9e5e7ccf33a3c9399f74d686e3",
+      "bytes": 31365
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\reward_learning_curves.png",
+      "sha256": "c5db1170391b27a842e235b19f9e542a053fc9fdf0693917e3628a6238b0d3ef",
+      "bytes": 122149
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\seed_distribution.pdf",
+      "sha256": "2b9222475f2dfe0336b8326ea69a65ae240a33d9c10fbd92e30a4c7b76cecefb",
+      "bytes": 13995
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\seed_distribution.png",
+      "sha256": "3e9da0e4ee3655cf5f61c7c3075269829d88e0df5d5f3134eecd4117ae960c0f",
+      "bytes": 34596
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\stage_change_summary.csv",
+      "sha256": "69fa29f1841dd42b8a8824d885ff2e17a6979c9ea5e7f4c3e699f1ea32d5b63a",
+      "bytes": 344
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\stage_changes.csv",
+      "sha256": "51724a2ca071e6e376b99779ccc27186cf6a939c8b9f1613952667f8f4dcc23c",
+      "bytes": 7823
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\stage_transition_changes.pdf",
+      "sha256": "ed482ecdf6ab081ebb520e63746edac3b60ad614df7af07263748f7142882ccb",
+      "bytes": 14591
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\reports\\report_001\\stage_transition_changes.png",
+      "sha256": "62f833299520ea2877b9d02995cdcb1b392075d87595b01334eee4add6a9a1e5",
+      "bytes": 36918
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\__init__.py",
+      "sha256": "2e0e45ae05d57a4cb1b02317443994999783572baf3e63e079371f496ba19ce3",
+      "bytes": 71
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\common.py",
+      "sha256": "c4724ab1f2496007846e10f0153f26980f3778b73157b794b6e797b2cd9f59b0",
+      "bytes": 6131
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\dqn.py",
+      "sha256": "59cd4a2c6f4a6db3ecc9ae208388e7f31063216ea6a220d18a90d75d86d8fc52",
+      "bytes": 3935
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\engine.py",
+      "sha256": "7da36d92b5f7d9678e8cb8ba07dc9e33764ce5302e2275788a280157ecba8622",
+      "bytes": 8713
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\environment.py",
+      "sha256": "dadda4c59e847642f492f744ef9aa618a02521e03b37dbbb2c76926d4dfddd94",
+      "bytes": 1458
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\evaluate.py",
+      "sha256": "dafb99b80c8c40b422b286cabeb841e9239897a54cb175ba1ed570abef1a05ff",
+      "bytes": 6558
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\prepare.py",
+      "sha256": "d075a9041b66381cc00e0a9cff8f867916b0faf23b925fec8ac26dbc6d7c21bd",
+      "bytes": 7656
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\report.py",
+      "sha256": "9e0dc80d59f03d7fa7462ca912dabf2dd73d71bf1da0abb30c6058bab1209338",
+      "bytes": 16357
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\schedule.py",
+      "sha256": "99379c1dc0f74c0cf79e97c63adaf961c6ff3101efc11c05379731a08943ffc7",
+      "bytes": 762
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\sweep.py",
+      "sha256": "d890baebff310a91f1f5ffea5340ce35c0c8813de9b3a4e403f5d248c217b5ef",
+      "bytes": 1009
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\train.py",
+      "sha256": "b028dc57a54b3f1fe35b0ce27d6dc6447319fa6560c4e248eec370b2f2b62d30",
+      "bytes": 7871
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\lab\\viewer_agent.py",
+      "sha256": "4d214d0a1632688119301ad66058a58732a0b947ce767c489d5184a366302bbe",
+      "bytes": 842
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\cube_env.py",
+      "sha256": "232d33917704bf1116baac188ebdb35254ad6226031cbc40b8865a6351aedc20",
+      "bytes": 7479
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\config.yaml",
+      "sha256": "2effca59a69d071aa07c932fc8fad7fab8ddeb9b447d75fdeac0b81f7f3b4304",
+      "bytes": 1241
+    }
+  ],
+  "training_source_hash": "a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7"
+}

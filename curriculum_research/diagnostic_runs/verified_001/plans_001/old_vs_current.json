@@ -1,0 +1,99 @@
+{
+  "old_config_available": true,
+  "rows": [
+    {
+      "item": "total_steps",
+      "old": 200000,
+      "current": 1000000
+    },
+    {
+      "item": "batch_size",
+      "old": 64,
+      "current": 128
+    },
+    {
+      "item": "replay_capacity",
+      "old": 50000,
+      "current": 100000
+    },
+    {
+      "item": "hidden_sizes",
+      "old": [
+        256,
+        256
+      ],
+      "current": [
+        256,
+        256
+      ]
+    },
+    {
+      "item": "learning_rate",
+      "old": 0.0001,
+      "current": 0.0001
+    },
+    {
+      "item": "gamma",
+      "old": 0.99,
+      "current": 0.99
+    },
+    {
+      "item": "learning_starts",
+      "old": 1000,
+      "current": 1000
+    },
+    {
+      "item": "train_frequency",
+      "old": 4,
+      "current": 4
+    },
+    {
+      "item": "target_update_steps",
+      "old": 1000,
+      "current": 1000
+    },
+    {
+      "item": "epsilon_decay_steps",
+      "old": 150000,
+      "current": 150000
+    },
+    {
+      "item": "max_episode_steps",
+      "old": 30,
+      "current": 30
+    },
+    {
+      "item": "train_seeds",
+      "old": [
+        11,
+        22,
+        33,
+        44,
+        55
+      ],
+      "current": [
+        22,
+        42,
+        123
+      ]
+    },
+    {
+      "item": "eval_cases_per_depth",
+      "old": 1000,
+      "current": 1000
+    },
+    {
+      "item": "eval_seed",
+      "old": 900001,
+      "current": 900001
+    }
+  ],
+  "old_model_run": "d4/seed11; configured comparison seeds were not all executed",
+  "old_training_range": "uniform 1..4 fixed; no warm-start",
+  "current_direct_range": "uniform 1..10 fixed; no warm-start",
+  "old_evaluation_limit": 30,
+  "current_evaluation_limit": 100,
+  "old_evaluation_sampling": "walk distribution with replacement",
+  "current_evaluation_sampling": "unique states within each depth",
+  "old_cube_source_equals_current": true
+}

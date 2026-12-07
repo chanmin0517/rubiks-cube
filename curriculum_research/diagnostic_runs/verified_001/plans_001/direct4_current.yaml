@@ -1,0 +1,51 @@
+experiment: direct4_matched_diagnostic_v1
+experiments_root: experiments_direct4_matched
+total_steps: 1000000
+train_seeds:
+- 22
+- 42
+- 123
+direct_max_depth: 4
+curriculum_stages:
+- max_depth: 4
+  steps: 1000000
+hidden_sizes:
+- 256
+- 256
+learning_rate: 0.0001
+optimizer: adam
+loss_function: smooth_l1
+replay_policy: retain
+epsilon_schedule: global_linear
+gamma: 0.99
+batch_size: 128
+replay_capacity: 100000
+learning_starts: 1000
+train_frequency: 4
+target_update_steps: 1000
+gradient_clip: 10.0
+epsilon_start: 1.0
+epsilon_end: 0.05
+epsilon_decay_steps: 150000
+max_episode_steps: 30
+eval_max_steps: 100
+success_reward: 1.0
+step_reward: -0.01
+device: cpu
+torch_threads: 2
+deterministic: true
+reset_attempt_limit: 1000
+log_every: 1000
+checkpoint_every: 100000
+evaluation_every: 100000
+evaluate_initial: true
+eval_max_depth: 15
+eval_cases_per_depth: 1000
+development_cases_per_depth: 64
+eval_seed: 900001
+development_seed: 800001
+enumerate_walk_depth: 3
+walk_enumeration_cap: 100000
+unique_draw_attempts: 200000
+exhaustive_max_depth: 3
+exhaustive_state_cap: 100000

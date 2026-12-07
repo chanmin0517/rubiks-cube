@@ -1,0 +1,7 @@
+{
+  "suite_sha256": "bc043947a167f690edd197a7eb4a68f55a392f8612fd47c42b6a48c56c315a60",
+  "scope": "existing DEVELOPMENT data; same fixed cases, no new policy evaluation",
+  "full_final_test_not_run": true,
+  "forgetting": "negative retained-skill delta is evidence of performance loss, not identification of a unique causal mechanism",
+  "reference": "end of the first curriculum stage that includes this depth; not a hindsight best checkpoint"
+}

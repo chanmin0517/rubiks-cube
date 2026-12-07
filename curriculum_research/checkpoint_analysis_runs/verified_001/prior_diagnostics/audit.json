@@ -1,0 +1,1329 @@
+{
+  "shared_checks": {
+    "transition_comparisons": 72,
+    "all_environment_evaluation_transitions_equal": true,
+    "single_eval_vs_replay_batch_encoding_equal": true,
+    "encoding_shape": [
+      1,
+      324
+    ],
+    "known_bellman_terminal_1_nonterminal_1_97": true,
+    "inverse_terminal_reward": 1.0,
+    "inverse_correctly_terminates": true
+  },
+  "runs": [
+    {
+      "method": "direct",
+      "seed": 22,
+      "logs": {
+        "logged_episodes": 42843,
+        "checkpoint_episodes": 42843,
+        "logged_episodes_match_checkpoint": true,
+        "success_episodes": 11077,
+        "success_reward_events_inferred": 11077,
+        "reward_event_inference_basis": "one terminal +1 per logged successful episode; reward formula checked against episode return",
+        "return_formula_mismatches": 0,
+        "transitions_covered": 1000000,
+        "logs_cover_checkpoint_budget": true,
+        "success_before_epsilon_min": 887,
+        "success_last_100k": 425,
+        "by_scramble_depth": {
+          "1": {
+            "episodes": 4293,
+            "successes": 2911
+          },
+          "2": {
+            "episodes": 4475,
+            "successes": 2456
+          },
+          "3": {
+            "episodes": 4306,
+            "successes": 1999
+          },
+          "4": {
+            "episodes": 4294,
+            "successes": 1631
+          },
+          "5": {
+            "episodes": 4307,
+            "successes": 1096
+          },
+          "6": {
+            "episodes": 4303,
+            "successes": 552
+          },
+          "7": {
+            "episodes": 4183,
+            "successes": 263
+          },
+          "8": {
+            "episodes": 4249,
+            "successes": 101
+          },
+          "9": {
+            "episodes": 4248,
+            "successes": 47
+          },
+          "10": {
+            "episodes": 4185,
+            "successes": 21
+          }
+        },
+        "by_100k_steps": {
+          "100000": {
+            "episodes": 3372,
+            "successes": 45
+          },
+          "200000": {
+            "episodes": 4891,
+            "successes": 1857
+          },
+          "300000": {
+            "episodes": 5093,
+            "successes": 2063
+          },
+          "400000": {
+            "episodes": 5004,
+            "successes": 1943
+          },
+          "500000": {
+            "episodes": 4836,
+            "successes": 1721
+          },
+          "600000": {
+            "episodes": 4664,
+            "successes": 1529
+          },
+          "700000": {
+            "episodes": 4512,
+            "successes": 1363
+          },
+          "800000": {
+            "episodes": 3437,
+            "successes": 121
+          },
+          "900000": {
+            "episodes": 3342,
+            "successes": 10
+          },
+          "1000000": {
+            "episodes": 3692,
+            "successes": 425
+          }
+        },
+        "log_overlap": {
+          "raw_rows": 42843,
+          "duplicate_steps": 0,
+          "conflicting_duplicates": 0
+        }
+      },
+      "checks": {
+        "step": 1000000,
+        "updates": 249751,
+        "expected_updates": 249751,
+        "update_count_matches": true,
+        "optimizer_step_min": 249751,
+        "optimizer_step_max": 249751,
+        "optimizer_counters_match": true,
+        "online_weights_finite": true,
+        "target_sync_due_at_snapshot": true,
+        "target_equals_online": true,
+        "target_snapshot_consistent": true,
+        "historical_target_sync_limitation": "snapshots cannot establish every historical 1000-step copy; current code/tests checked separately",
+        "epsilon_next": 0.050000000000000044,
+        "epsilon_saved_matches": true,
+        "actions_match": true,
+        "source_hash_matches": true,
+        "environment_hash_matches": true,
+        "replay_size": 100000,
+        "replay_success_transitions": 425,
+        "replay_success_fraction": 0.0042500002309679985,
+        "replay_plus_success_reward": 425,
+        "reward_terminal_mismatches": 0,
+        "terminal_next_solved_mismatches": 0,
+        "nonterminal_reward_mismatches": 0,
+        "state_values_in_range": true,
+        "replay_centers_fixed": true
+      },
+      "one_step_inverse_selected": 0,
+      "failure_examples": [
+        {
+          "id": "test_0",
+          "depth": 1,
+          "first_20_actions": [
+            "L",
+            "R'",
+            "U",
+            "R'",
+            "R'",
+            "R'",
+            "D'",
+            "D'",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F"
+          ],
+          "state_revisits": 91
+        },
+        {
+          "id": "test_1",
+          "depth": 1,
+          "first_20_actions": [
+            "U",
+            "R'",
+            "R'",
+            "R'",
+            "D'",
+            "D'",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F"
+          ],
+          "state_revisits": 93
+        },
+        {
+          "id": "test_2",
+          "depth": 1,
+          "first_20_actions": [
+            "B'",
+            "L",
+            "L",
+            "R'",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F"
+          ],
+          "state_revisits": 95
+        }
+      ]
+    },
+    {
+      "method": "direct",
+      "seed": 42,
+      "logs": {
+        "logged_episodes": 42462,
+        "checkpoint_episodes": 42462,
+        "logged_episodes_match_checkpoint": true,
+        "success_episodes": 10645,
+        "success_reward_events_inferred": 10645,
+        "reward_event_inference_basis": "one terminal +1 per logged successful episode; reward formula checked against episode return",
+        "return_formula_mismatches": 0,
+        "transitions_covered": 1000000,
+        "logs_cover_checkpoint_budget": true,
+        "success_before_epsilon_min": 812,
+        "success_last_100k": 8,
+        "by_scramble_depth": {
+          "1": {
+            "episodes": 4297,
+            "successes": 2679
+          },
+          "2": {
+            "episodes": 4317,
+            "successes": 2278
+          },
+          "3": {
+            "episodes": 4201,
+            "successes": 1957
+          },
+          "4": {
+            "episodes": 4205,
+            "successes": 1590
+          },
+          "5": {
+            "episodes": 4246,
+            "successes": 1086
+          },
+          "6": {
+            "episodes": 4270,
+            "successes": 590
+          },
+          "7": {
+            "episodes": 4242,
+            "successes": 277
+          },
+          "8": {
+            "episodes": 4135,
+            "successes": 110
+          },
+          "9": {
+            "episodes": 4239,
+            "successes": 61
+          },
+          "10": {
+            "episodes": 4310,
+            "successes": 17
+          }
+        },
+        "by_100k_steps": {
+          "100000": {
+            "episodes": 3382,
+            "successes": 58
+          },
+          "200000": {
+            "episodes": 4861,
+            "successes": 1823
+          },
+          "300000": {
+            "episodes": 5311,
+            "successes": 2316
+          },
+          "400000": {
+            "episodes": 4950,
+            "successes": 1879
+          },
+          "500000": {
+            "episodes": 4709,
+            "successes": 1590
+          },
+          "600000": {
+            "episodes": 4748,
+            "successes": 1628
+          },
+          "700000": {
+            "episodes": 4485,
+            "successes": 1329
+          },
+          "800000": {
+            "episodes": 3336,
+            "successes": 5
+          },
+          "900000": {
+            "episodes": 3339,
+            "successes": 9
+          },
+          "1000000": {
+            "episodes": 3341,
+            "successes": 8
+          }
+        },
+        "log_overlap": {
+          "raw_rows": 42462,
+          "duplicate_steps": 0,
+          "conflicting_duplicates": 0
+        }
+      },
+      "checks": {
+        "step": 1000000,
+        "updates": 249751,
+        "expected_updates": 249751,
+        "update_count_matches": true,
+        "optimizer_step_min": 249751,
+        "optimizer_step_max": 249751,
+        "optimizer_counters_match": true,
+        "online_weights_finite": true,
+        "target_sync_due_at_snapshot": true,
+        "target_equals_online": true,
+        "target_snapshot_consistent": true,
+        "historical_target_sync_limitation": "snapshots cannot establish every historical 1000-step copy; current code/tests checked separately",
+        "epsilon_next": 0.050000000000000044,
+        "epsilon_saved_matches": true,
+        "actions_match": true,
+        "source_hash_matches": true,
+        "environment_hash_matches": true,
+        "replay_size": 100000,
+        "replay_success_transitions": 8,
+        "replay_success_fraction": 7.999999797903001e-05,
+        "replay_plus_success_reward": 8,
+        "reward_terminal_mismatches": 0,
+        "terminal_next_solved_mismatches": 0,
+        "nonterminal_reward_mismatches": 0,
+        "state_values_in_range": true,
+        "replay_centers_fixed": true
+      },
+      "one_step_inverse_selected": 0,
+      "failure_examples": [
+        {
+          "id": "test_0",
+          "depth": 1,
+          "first_20_actions": [
+            "R",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B",
+            "B"
+          ],
+          "state_revisits": 96
+        },
+        {
+          "id": "test_1",
+          "depth": 1,
+          "first_20_actions": [
+            "U",
+            "D'",
+            "B",
+            "F",
+            "B",
+            "F",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'"
+          ],
+          "state_revisits": 93
+        },
+        {
+          "id": "test_2",
+          "depth": 1,
+          "first_20_actions": [
+            "D'",
+            "B",
+            "L",
+            "R'",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U"
+          ],
+          "state_revisits": 95
+        }
+      ]
+    },
+    {
+      "method": "direct",
+      "seed": 123,
+      "logs": {
+        "logged_episodes": 42253,
+        "checkpoint_episodes": 42253,
+        "logged_episodes_match_checkpoint": true,
+        "success_episodes": 10388,
+        "success_reward_events_inferred": 10388,
+        "reward_event_inference_basis": "one terminal +1 per logged successful episode; reward formula checked against episode return",
+        "return_formula_mismatches": 0,
+        "transitions_covered": 1000000,
+        "logs_cover_checkpoint_budget": true,
+        "success_before_epsilon_min": 975,
+        "success_last_100k": 181,
+        "by_scramble_depth": {
+          "1": {
+            "episodes": 4145,
+            "successes": 2633
+          },
+          "2": {
+            "episodes": 4229,
+            "successes": 2199
+          },
+          "3": {
+            "episodes": 4254,
+            "successes": 1923
+          },
+          "4": {
+            "episodes": 4299,
+            "successes": 1590
+          },
+          "5": {
+            "episodes": 4226,
+            "successes": 999
+          },
+          "6": {
+            "episodes": 4298,
+            "successes": 605
+          },
+          "7": {
+            "episodes": 4147,
+            "successes": 258
+          },
+          "8": {
+            "episodes": 4154,
+            "successes": 104
+          },
+          "9": {
+            "episodes": 4200,
+            "successes": 51
+          },
+          "10": {
+            "episodes": 4301,
+            "successes": 26
+          }
+        },
+        "by_100k_steps": {
+          "100000": {
+            "episodes": 3452,
+            "successes": 137
+          },
+          "200000": {
+            "episodes": 4803,
+            "successes": 1766
+          },
+          "300000": {
+            "episodes": 5150,
+            "successes": 2121
+          },
+          "400000": {
+            "episodes": 4998,
+            "successes": 1939
+          },
+          "500000": {
+            "episodes": 4785,
+            "successes": 1669
+          },
+          "600000": {
+            "episodes": 4873,
+            "successes": 1772
+          },
+          "700000": {
+            "episodes": 4020,
+            "successes": 787
+          },
+          "800000": {
+            "episodes": 3339,
+            "successes": 7
+          },
+          "900000": {
+            "episodes": 3339,
+            "successes": 9
+          },
+          "1000000": {
+            "episodes": 3494,
+            "successes": 181
+          }
+        },
+        "log_overlap": {
+          "raw_rows": 42253,
+          "duplicate_steps": 0,
+          "conflicting_duplicates": 0
+        }
+      },
+      "checks": {
+        "step": 1000000,
+        "updates": 249751,
+        "expected_updates": 249751,
+        "update_count_matches": true,
+        "optimizer_step_min": 249751,
+        "optimizer_step_max": 249751,
+        "optimizer_counters_match": true,
+        "online_weights_finite": true,
+        "target_sync_due_at_snapshot": true,
+        "target_equals_online": true,
+        "target_snapshot_consistent": true,
+        "historical_target_sync_limitation": "snapshots cannot establish every historical 1000-step copy; current code/tests checked separately",
+        "epsilon_next": 0.050000000000000044,
+        "epsilon_saved_matches": true,
+        "actions_match": true,
+        "source_hash_matches": true,
+        "environment_hash_matches": true,
+        "replay_size": 100000,
+        "replay_success_transitions": 181,
+        "replay_success_fraction": 0.0018100000452250242,
+        "replay_plus_success_reward": 181,
+        "reward_terminal_mismatches": 0,
+        "terminal_next_solved_mismatches": 0,
+        "nonterminal_reward_mismatches": 0,
+        "state_values_in_range": true,
+        "replay_centers_fixed": true
+      },
+      "one_step_inverse_selected": 0,
+      "failure_examples": [
+        {
+          "id": "test_0",
+          "depth": 1,
+          "first_20_actions": [
+            "L",
+            "R'",
+            "F'",
+            "U",
+            "R",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L"
+          ],
+          "state_revisits": 94
+        },
+        {
+          "id": "test_1",
+          "depth": 1,
+          "first_20_actions": [
+            "F'",
+            "U",
+            "R",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L"
+          ],
+          "state_revisits": 96
+        },
+        {
+          "id": "test_2",
+          "depth": 1,
+          "first_20_actions": [
+            "L",
+            "R",
+            "F'",
+            "U",
+            "R",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L",
+            "L'",
+            "L"
+          ],
+          "state_revisits": 94
+        }
+      ]
+    },
+    {
+      "method": "curriculum",
+      "seed": 22,
+      "logs": {
+        "logged_episodes": 156582,
+        "checkpoint_episodes": 156582,
+        "logged_episodes_match_checkpoint": true,
+        "success_episodes": 135185,
+        "success_reward_events_inferred": 135185,
+        "reward_event_inference_basis": "one terminal +1 per logged successful episode; reward formula checked against episode return",
+        "return_formula_mismatches": 0,
+        "transitions_covered": 1000000,
+        "logs_cover_checkpoint_budget": true,
+        "success_before_epsilon_min": 21626,
+        "success_last_100k": 2572,
+        "by_scramble_depth": {
+          "1": {
+            "episodes": 47869,
+            "successes": 46458
+          },
+          "2": {
+            "episodes": 47412,
+            "successes": 45426
+          },
+          "3": {
+            "episodes": 19998,
+            "successes": 19452
+          },
+          "4": {
+            "episodes": 20038,
+            "successes": 17229
+          },
+          "5": {
+            "episodes": 6636,
+            "successes": 3893
+          },
+          "6": {
+            "episodes": 6539,
+            "successes": 2084
+          },
+          "7": {
+            "episodes": 2972,
+            "successes": 448
+          },
+          "8": {
+            "episodes": 2899,
+            "successes": 152
+          },
+          "9": {
+            "episodes": 1115,
+            "successes": 25
+          },
+          "10": {
+            "episodes": 1104,
+            "successes": 18
+          }
+        },
+        "by_100k_steps": {
+          "100000": {
+            "episodes": 5565,
+            "successes": 2519
+          },
+          "200000": {
+            "episodes": 49406,
+            "successes": 49167
+          },
+          "300000": {
+            "episodes": 26609,
+            "successes": 25601
+          },
+          "400000": {
+            "episodes": 27245,
+            "successes": 26317
+          },
+          "500000": {
+            "episodes": 11268,
+            "successes": 9003
+          },
+          "600000": {
+            "episodes": 11043,
+            "successes": 8719
+          },
+          "700000": {
+            "episodes": 7059,
+            "successes": 4258
+          },
+          "800000": {
+            "episodes": 7030,
+            "successes": 4228
+          },
+          "900000": {
+            "episodes": 5771,
+            "successes": 2801
+          },
+          "1000000": {
+            "episodes": 5586,
+            "successes": 2572
+          }
+        },
+        "log_overlap": {
+          "raw_rows": 157842,
+          "duplicate_steps": 1260,
+          "conflicting_duplicates": 0
+        }
+      },
+      "checks": {
+        "step": 1000000,
+        "updates": 249751,
+        "expected_updates": 249751,
+        "update_count_matches": true,
+        "optimizer_step_min": 249751,
+        "optimizer_step_max": 249751,
+        "optimizer_counters_match": true,
+        "online_weights_finite": true,
+        "target_sync_due_at_snapshot": true,
+        "target_equals_online": true,
+        "target_snapshot_consistent": true,
+        "historical_target_sync_limitation": "snapshots cannot establish every historical 1000-step copy; current code/tests checked separately",
+        "epsilon_next": 0.050000000000000044,
+        "epsilon_saved_matches": true,
+        "actions_match": true,
+        "source_hash_matches": true,
+        "environment_hash_matches": true,
+        "replay_size": 100000,
+        "replay_success_transitions": 2572,
+        "replay_success_fraction": 0.02572000026702881,
+        "replay_plus_success_reward": 2572,
+        "reward_terminal_mismatches": 0,
+        "terminal_next_solved_mismatches": 0,
+        "nonterminal_reward_mismatches": 0,
+        "state_values_in_range": true,
+        "replay_centers_fixed": true
+      },
+      "one_step_inverse_selected": 12,
+      "failure_examples": [
+        {
+          "id": "test_28",
+          "depth": 2,
+          "first_20_actions": [
+            "B'",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'"
+          ],
+          "state_revisits": 98
+        },
+        {
+          "id": "test_39",
+          "depth": 2,
+          "first_20_actions": [
+            "R'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F"
+          ],
+          "state_revisits": 98
+        },
+        {
+          "id": "test_67",
+          "depth": 2,
+          "first_20_actions": [
+            "F",
+            "B'",
+            "B'",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'",
+            "B",
+            "B'"
+          ],
+          "state_revisits": 96
+        }
+      ]
+    },
+    {
+      "method": "curriculum",
+      "seed": 42,
+      "logs": {
+        "logged_episodes": 154642,
+        "checkpoint_episodes": 154642,
+        "logged_episodes_match_checkpoint": true,
+        "success_episodes": 133048,
+        "success_reward_events_inferred": 133048,
+        "reward_event_inference_basis": "one terminal +1 per logged successful episode; reward formula checked against episode return",
+        "return_formula_mismatches": 0,
+        "transitions_covered": 1000000,
+        "logs_cover_checkpoint_budget": true,
+        "success_before_epsilon_min": 20942,
+        "success_last_100k": 2271,
+        "by_scramble_depth": {
+          "1": {
+            "episodes": 47037,
+            "successes": 45561
+          },
+          "2": {
+            "episodes": 46927,
+            "successes": 44899
+          },
+          "3": {
+            "episodes": 19822,
+            "successes": 19204
+          },
+          "4": {
+            "episodes": 19690,
+            "successes": 16792
+          },
+          "5": {
+            "episodes": 6656,
+            "successes": 3859
+          },
+          "6": {
+            "episodes": 6583,
+            "successes": 2163
+          },
+          "7": {
+            "episodes": 2930,
+            "successes": 361
+          },
+          "8": {
+            "episodes": 2866,
+            "successes": 175
+          },
+          "9": {
+            "episodes": 1110,
+            "successes": 23
+          },
+          "10": {
+            "episodes": 1021,
+            "successes": 11
+          }
+        },
+        "by_100k_steps": {
+          "100000": {
+            "episodes": 5257,
+            "successes": 2185
+          },
+          "200000": {
+            "episodes": 49236,
+            "successes": 48960
+          },
+          "300000": {
+            "episodes": 25846,
+            "successes": 24775
+          },
+          "400000": {
+            "episodes": 27049,
+            "successes": 26098
+          },
+          "500000": {
+            "episodes": 11239,
+            "successes": 8969
+          },
+          "600000": {
+            "episodes": 10964,
+            "successes": 8635
+          },
+          "700000": {
+            "episodes": 7173,
+            "successes": 4393
+          },
+          "800000": {
+            "episodes": 7008,
+            "successes": 4208
+          },
+          "900000": {
+            "episodes": 5556,
+            "successes": 2554
+          },
+          "1000000": {
+            "episodes": 5314,
+            "successes": 2271
+          }
+        },
+        "log_overlap": {
+          "raw_rows": 154642,
+          "duplicate_steps": 0,
+          "conflicting_duplicates": 0
+        }
+      },
+      "checks": {
+        "step": 1000000,
+        "updates": 249751,
+        "expected_updates": 249751,
+        "update_count_matches": true,
+        "optimizer_step_min": 249751,
+        "optimizer_step_max": 249751,
+        "optimizer_counters_match": true,
+        "online_weights_finite": true,
+        "target_sync_due_at_snapshot": true,
+        "target_equals_online": true,
+        "target_snapshot_consistent": true,
+        "historical_target_sync_limitation": "snapshots cannot establish every historical 1000-step copy; current code/tests checked separately",
+        "epsilon_next": 0.050000000000000044,
+        "epsilon_saved_matches": true,
+        "actions_match": true,
+        "source_hash_matches": true,
+        "environment_hash_matches": true,
+        "replay_size": 100000,
+        "replay_success_transitions": 2271,
+        "replay_success_fraction": 0.022709999233484268,
+        "replay_plus_success_reward": 2271,
+        "reward_terminal_mismatches": 0,
+        "terminal_next_solved_mismatches": 0,
+        "nonterminal_reward_mismatches": 0,
+        "state_values_in_range": true,
+        "replay_centers_fixed": true
+      },
+      "one_step_inverse_selected": 12,
+      "failure_examples": [
+        {
+          "id": "test_30",
+          "depth": 2,
+          "first_20_actions": [
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F"
+          ],
+          "state_revisits": 99
+        },
+        {
+          "id": "test_48",
+          "depth": 2,
+          "first_20_actions": [
+            "L",
+            "B'",
+            "B'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F"
+          ],
+          "state_revisits": 96
+        },
+        {
+          "id": "test_50",
+          "depth": 2,
+          "first_20_actions": [
+            "D",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U",
+            "U'",
+            "U"
+          ],
+          "state_revisits": 98
+        }
+      ]
+    },
+    {
+      "method": "curriculum",
+      "seed": 123,
+      "logs": {
+        "logged_episodes": 154032,
+        "checkpoint_episodes": 154032,
+        "logged_episodes_match_checkpoint": true,
+        "success_episodes": 132405,
+        "success_reward_events_inferred": 132405,
+        "reward_event_inference_basis": "one terminal +1 per logged successful episode; reward formula checked against episode return",
+        "return_formula_mismatches": 0,
+        "transitions_covered": 1000000,
+        "logs_cover_checkpoint_budget": true,
+        "success_before_epsilon_min": 19067,
+        "success_last_100k": 2533,
+        "by_scramble_depth": {
+          "1": {
+            "episodes": 46195,
+            "successes": 44613
+          },
+          "2": {
+            "episodes": 46261,
+            "successes": 44096
+          },
+          "3": {
+            "episodes": 20145,
+            "successes": 19626
+          },
+          "4": {
+            "episodes": 20159,
+            "successes": 17381
+          },
+          "5": {
+            "episodes": 6711,
+            "successes": 4013
+          },
+          "6": {
+            "episodes": 6529,
+            "successes": 2048
+          },
+          "7": {
+            "episodes": 2912,
+            "successes": 413
+          },
+          "8": {
+            "episodes": 2897,
+            "successes": 176
+          },
+          "9": {
+            "episodes": 1096,
+            "successes": 28
+          },
+          "10": {
+            "episodes": 1127,
+            "successes": 11
+          }
+        },
+        "by_100k_steps": {
+          "100000": {
+            "episodes": 4401,
+            "successes": 1191
+          },
+          "200000": {
+            "episodes": 47903,
+            "successes": 47539
+          },
+          "300000": {
+            "episodes": 26490,
+            "successes": 25473
+          },
+          "400000": {
+            "episodes": 27489,
+            "successes": 26592
+          },
+          "500000": {
+            "episodes": 11142,
+            "successes": 8881
+          },
+          "600000": {
+            "episodes": 11160,
+            "successes": 8869
+          },
+          "700000": {
+            "episodes": 7147,
+            "successes": 4358
+          },
+          "800000": {
+            "episodes": 7106,
+            "successes": 4311
+          },
+          "900000": {
+            "episodes": 5652,
+            "successes": 2658
+          },
+          "1000000": {
+            "episodes": 5542,
+            "successes": 2533
+          }
+        },
+        "log_overlap": {
+          "raw_rows": 154032,
+          "duplicate_steps": 0,
+          "conflicting_duplicates": 0
+        }
+      },
+      "checks": {
+        "step": 1000000,
+        "updates": 249751,
+        "expected_updates": 249751,
+        "update_count_matches": true,
+        "optimizer_step_min": 249751,
+        "optimizer_step_max": 249751,
+        "optimizer_counters_match": true,
+        "online_weights_finite": true,
+        "target_sync_due_at_snapshot": true,
+        "target_equals_online": true,
+        "target_snapshot_consistent": true,
+        "historical_target_sync_limitation": "snapshots cannot establish every historical 1000-step copy; current code/tests checked separately",
+        "epsilon_next": 0.050000000000000044,
+        "epsilon_saved_matches": true,
+        "actions_match": true,
+        "source_hash_matches": true,
+        "environment_hash_matches": true,
+        "replay_size": 100000,
+        "replay_success_transitions": 2533,
+        "replay_success_fraction": 0.02532999962568283,
+        "replay_plus_success_reward": 2533,
+        "reward_terminal_mismatches": 0,
+        "terminal_next_solved_mismatches": 0,
+        "nonterminal_reward_mismatches": 0,
+        "state_values_in_range": true,
+        "replay_centers_fixed": true
+      },
+      "one_step_inverse_selected": 12,
+      "failure_examples": [
+        {
+          "id": "test_18",
+          "depth": 2,
+          "first_20_actions": [
+            "B",
+            "R'",
+            "R",
+            "R'",
+            "R",
+            "R'",
+            "R",
+            "R'",
+            "R",
+            "R'",
+            "R",
+            "R'",
+            "R",
+            "R'",
+            "R",
+            "R'",
+            "R",
+            "R'",
+            "R",
+            "R'"
+          ],
+          "state_revisits": 98
+        },
+        {
+          "id": "test_45",
+          "depth": 2,
+          "first_20_actions": [
+            "U'",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'",
+            "F",
+            "F'"
+          ],
+          "state_revisits": 98
+        },
+        {
+          "id": "test_65",
+          "depth": 2,
+          "first_20_actions": [
+            "R'",
+            "L'",
+            "R",
+            "L'",
+            "L'",
+            "L'",
+            "R'",
+            "L'",
+            "R",
+            "L'",
+            "L'",
+            "L'",
+            "R'",
+            "L'",
+            "R",
+            "L'",
+            "L'",
+            "L'",
+            "R'",
+            "L'"
+          ],
+          "state_revisits": 95
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "success-reward events are inferred from terminal episode logs and verified return formulas",
+    "saved checkpoints cannot prove every historical target sync or transient gradient",
+    "overestimated/misranked Q is measured; its unique causal origin is not established"
+  ]
+}

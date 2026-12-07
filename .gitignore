@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.env
+.env.*
+!.env.example
+
+*.pt
+*.pth
+**/tensorboard/
+**/logs/
+
+curriculum_research/experiments_direct4_matched/direct/
+rubiks_research/artifacts/

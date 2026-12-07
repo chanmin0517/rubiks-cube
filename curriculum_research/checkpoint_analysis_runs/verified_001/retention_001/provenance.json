@@ -1,0 +1,7 @@
+{
+  "suite_path": "C:\\Users\\user\\Desktop\\강화학습\\project\\rubiks_cube_3d\\curriculum_research\\experiments\\evaluation\\fixed_eval_states\\test.json",
+  "suite_sha256": "7a517c1196d1bd83e465ccd272ef33c00285c40ce4d41ec62bdcd1c7c0588c3f",
+  "comparison": "first covering stage to predeclared final 1M, identical case IDs",
+  "model_selection": false,
+  "training_performed": false
+}

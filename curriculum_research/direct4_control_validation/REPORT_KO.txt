@@ -1,0 +1,108 @@
+Direct-4 통제 실험 구현·검증 결과
+작성일: 2026-12-05, Asia/Seoul
+
+결론
+Direct-4 전용 실행·재개·평가·비교 도구를 실제 프로젝트에 설치했고, 준비 및 검증을 완료했다.
+100만 스텝 연구 학습은 실행하지 않았다. 현재 Direct-4 연구 모델/실험 성능 결과는 없다.
+세 시드의 실제 학습 시작 명령은 README_DIRECT4_CONTROL.md에 제공한다.
+
+기준 확인
+프로젝트 config.yaml과 Direct/Curriculum seed22/42/123의 여섯 latest.pt를 읽었다.
+실제 global_step=1000000, config, environment/source hash, method/seed, actions가 일치했다.
+현재 학습 소스 해시: a10930b5ffaf564e7261839b4733250bafde6f305bb3fd1c70e9d9affec400c7.
+기존 lab 학습/환경/회전/보상 코드는 수정하지 않았다.
+
+학습 동작 차이는 Direct의 깊이 샘플링 상한10→4뿐이다.
+설정 파일의 전체 차이는 direct_max_depth, experiment, experiments_root, curriculum_stages다.
+experiment/root는 식별/저장용이고, curriculum_stages는 원래 검증기에 맞춘 미사용 단일 단계다.
+Direct의 phase_at은 curriculum_stages를 참조하지 않으며, 모든 관측 step에서 최대4를 유지했다.
+검증기와 기존 소스 식별값을 보존하려고 기존 lab 코드를 바꾸지 않은 선택이다.
+
+불변 설정
+기본 DQN; 54스티커→324 원핫; 12개90도 행동; 네트워크324-256-256-12, ReLU.
+Adam lr0.0001, gamma0.99, batch128, replay100000, warm-up1000,
+업데이트4스텝마다, target복사1000스텝마다, SmoothL1 loss, gradient L2 norm clip10.
+epsilon1→0.05, 전역150000스텝 감소. 학습 에피소드30행동, 평가100행동.
+완성+1/미완성-0.01. scramble 직전역회전/동일행동3연속 금지, 해결중 행동제약 없음.
+1~4 균등 깊이 샘플링; 해당 깊이의 완성 시작만 재추첨. 1M스텝, seeds22/42/123.
+체크포인트/개발평가는100k간격, CPU/2threads/deterministic=true.
+
+평가셋
+기존 개발/테스트 JSON을 experiments_direct4_matched/evaluation/fixed_eval_states로
+byte-identical 복사했고, 생성 함수를 호출하지 않았다.
+development:908개, seed800001,
+SHA256=bc043947a167f690edd197a7eb4a68f55a392f8612fd47c42b6a48c56c315a60.
+test:14320개, seed900001,
+SHA256=7a517c1196d1bd83e465ccd272ef33c00285c40ce4d41ec62bdcd1c7c0588c3f.
+walk13126개와 BFS1194개는 별도 집계한다. 모델 선택은 개발셋만 사용한다.
+
+신규 파일
+direct4_control/__init__.py
+direct4_control/config.yaml
+direct4_control/common.py:원본 대조/설정 차이/평가셋 동일성/출력·재개 경로 검사.
+direct4_control/prepare.py:기준 기록 및 기존 평가셋의 동일 복사본 준비.
+direct4_control/verify.py:학습 없는 초기화/설정/평가셋/원본파일 보존 점검.
+direct4_control/train.py:기존 lab.train.train을 재사용하는 Direct 전용 CLI.
+direct4_control/evaluate.py:저장된30개 체크포인트의 개발/테스트 Greedy 평가.
+direct4_control/compare.py:기존60개 측정과 신규30개를 연결하는 표/그래프 도구.
+direct4_control_tests/test_direct4_control.py
+README_DIRECT4_CONTROL.md
+experiments_direct4_matched/direct4_control_manifest.json 및 두 평가셋 복사본.
+기존 파일을 수정하지 않고 새 파일/폴더만 추가했다.
+
+검증 결과
+단위 테스트9개 통과, 실패/오류0.
+실제 설정의 임시 Engine만1005+7+7=1019 transition 진행했다.
+warm-up 이후 optimizer state가 있는 체크포인트를 복원하고, 다음7회 행동/보상/지표와
+online/target/optimizer/replay/global step/epsilon/RNG/현재 에피소드 상태가 완전 일치했다.
+임시 모델과 그래프 fixture는 임시 폴더에서 제거했으며 연구 결과로 저장하지 않았다.
+모든 시드에서 torch.load 없이 새 Engine 초기화, step0/빈optimizer/replay를 확인했다.
+같은 시드는 기존 Direct-10 최초 난수 초기화와 같고, 세 시드의 초기 가중치 해시는 서로 다르다.
+과거 학습 가중치 복사는 없었다.
+100k간격 저장은 설정과 기존 저장 코드/상호배타 저장을 확인한 것이다. 100k 학습 검증을 실행한 것은 아니다.
+오래된 실험/다른 시드 checkpoint 경로와 설정 mismatch를 거부한다.
+평가 함수는 실제 Greedy를 사용하며 가중치/gradient/RNG를 변경하지 않았다.
+train/evaluate/compare/verify CLI의 --help가 실제 설치 상태에서 정상 동작했다.
+기존 실제60개 분석 관측값을 비교 입력으로 읽고 모델 파일 해시까지 확인했다.
+Direct-4 측정30개는 누락으로 명시되었고, 기본 완전 비교/평가가 이를 거부했다.
+연구 checkpoint가 없을 때 평가 출력/가상 결과가 생성되지 않음을 확인했다.
+기존 실험/코드253개 파일을 전후 SHA256으로 대조, 변경0; 그중 모델66개 모두 보존.
+준비 완료 시 Direct-4 seed별 연구 run 폴더와 checkpoint는0개다.
+
+저장 경로와 실행
+프로젝트: C:\Users\user\Desktop\강화학습\project\rubiks_cube_3d\curriculum_research
+새 학습 결과: experiments_direct4_matched/direct/seed_{22,42,123}/
+체크포인트: checkpoints/step_100000.pt ... step_1000000.pt, latest.pt.
+로그: logs/session_***/, tensorboard/session_***/, 개발평가: development/step_*.json.
+평가/비교: analyses_direct4/development_001, test_001, comparison_001.
+모든 전체 PowerShell 명령은 README_DIRECT4_CONTROL.md에 있으며 존재하는 CLI만 사용한다.
+
+학습:
+python -m direct4_control.train --seed 22
+python -m direct4_control.train --seed 42
+python -m direct4_control.train --seed 123
+
+재개 예시:
+python -m direct4_control.train --seed 22 --resume experiments_direct4_matched/direct/seed_22/checkpoints/latest.pt
+
+학습 완료 후:
+python -m direct4_control.evaluate --split development --output analyses_direct4/development_001
+python -m direct4_control.evaluate --split test --output analyses_direct4/test_001
+python -m direct4_control.compare --direct4 analyses_direct4/test_001 --output analyses_direct4/comparison_001
+
+평가 및 그래프 출력
+시드/깊이/학습step별 성공률, 성공회전수, 상태재방문/역회전/timeout,
+공통1~4회 및1~15회 macro, 상태수 가중 micro, 학습범위 안팎을 구분한다.
+시드별 대응차이/표준편차/95%t구간과60만·80만→100만의 후기변화를 CSV로 저장한다.
+실제 결과가 생기면6개 PPT용 PNG를 만든다. 지금은 실제 Direct-4 성능 그래프가 없다.
+설정/체크포인트/SHA256/평가셋 경로·split/학습step가 provenance와 CSV에 포함된다.
+
+주의사항
+기존 PyTorch 환경을 선택한 뒤 실행한다. 동일seed 중복프로세스는 피한다.
+새 학습을 이미 시작했다면 --resume을 사용한다. 완료한1M에는 추가 예산이 없다.
+평가/그래프 출력은 기존 디렉터리를 덮어쓰지 않으므로 재실행할 때 새 번호를 사용한다.
+학습이 끝나기 전 --allow-partial 없이 전체 평가하면 누락을 이유로 중단하는 것이 정상이다.
+Direct-4범위밖은5~15이고, 다른 최종모델의 범위밖은11~15이므로 범위를 명시한다.
+세 모델 비교만으로 커리큘럼 순서의 효과를 독립적으로 증명할 수 없다.
+학습시드3개 기반 신뢰구간, 섞기 생성깊이와 최단거리의 차이도 함께 보고해야 한다.
+현재 Direct-4가 안정적인지/붕괴하는지는 아직 판단할 수 없다.

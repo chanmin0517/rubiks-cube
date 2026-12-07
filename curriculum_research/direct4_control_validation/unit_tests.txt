@@ -1,0 +1,14 @@
+test_checkpoint_identity_and_old_resume_rejected (test_direct4_control.Direct4ControlTests.test_checkpoint_identity_and_old_resume_rejected) ... ok
+test_comparison_loader_recognizes_direct4_and_rejects_wrong_suite (test_direct4_control.Direct4ControlTests.test_comparison_loader_recognizes_direct4_and_rejects_wrong_suite) ... ok
+test_comparison_stats_and_six_plots_are_test_fixtures_only (test_direct4_control.Direct4ControlTests.test_comparison_stats_and_six_plots_are_test_fixtures_only) ... ok
+test_evaluation_reuses_pure_greedy_and_does_not_change_weights (test_direct4_control.Direct4ControlTests.test_evaluation_reuses_pure_greedy_and_does_not_change_weights) ... ok
+test_fixed_phase_and_full_sampling_support (test_direct4_control.Direct4ControlTests.test_fixed_phase_and_full_sampling_support) ... ok
+test_fresh_initialization_for_all_seeds_matches_original_pairing (test_direct4_control.Direct4ControlTests.test_fresh_initialization_for_all_seeds_matches_original_pairing) ... ok
+test_only_effective_sampling_depth_changes (test_direct4_control.Direct4ControlTests.test_only_effective_sampling_depth_changes) ... ok
+test_resume_preserves_optimizer_replay_rng_and_next_trajectory (test_direct4_control.Direct4ControlTests.test_resume_preserves_optimizer_replay_rng_and_next_trajectory) ... ok
+test_training_wrapper_delegates_without_warm_start (test_direct4_control.Direct4ControlTests.test_training_wrapper_delegates_without_warm_start) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 9.258s
+
+OK

@@ -1,0 +1,33 @@
+{
+  "scope": "short unit tests and environment checks only; no experiment training",
+  "tests_run": 32,
+  "tests_passed": 31,
+  "tests_skipped": 1,
+  "skip_reason": "optional gymnasium not installed",
+  "python_syntax_files_checked": 15,
+  "packages": {
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "tensorboard": "2.22.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "suite_sha256": "72cb1cacb8a4f82152489c255d6a0a1f42d793549ae52fa3cb94e7673d519c18",
+  "suite_cases": 9194,
+  "suite_counts": {
+    "sampled:1": 1000,
+    "sampled:2": 1000,
+    "sampled:3": 1000,
+    "sampled:4": 1000,
+    "sampled:5": 1000,
+    "sampled:6": 1000,
+    "sampled:7": 1000,
+    "sampled:8": 1000,
+    "exhaustive:1": 12,
+    "exhaustive:2": 114,
+    "exhaustive:3": 1068
+  },
+  "environment_sha256": "232d33917704bf1116baac188ebdb35254ad6226031cbc40b8865a6351aedc20",
+  "training_artifacts_exist": false,
+  "model_performance_claimed": false
+}
