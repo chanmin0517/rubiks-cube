@@ -113,3 +113,17 @@ action_scores = network(x)  # DQN이면 각 행동의 Q값
 각 12개 행동의 역회전, 4회 반복, 100개 seed의 100회 섞기 복원, 면 내부 시계 방향, 독립 U/F 인접 띠 이동, 중심·색 개수 보존, 반대 면 교환 가능성, `R U R' U'` 6회 반복을 검증합니다. 환경에서는 재현성, 관측 보존, 성공/시간 제한/종료 후 호출, 잘못된 입력을 검사합니다. Gymnasium 설치 시 공식 환경 검사도 실행하며 미설치 시 해당 테스트만 건너뜁니다.
 
 공식 API 참고: https://gymnasium.farama.org/api/env/
+
+## 학습된 모델 다운로드
+
+[최종 학습 모델 9개 다운로드](https://github.com/chanmin0517/rubiks-cube/releases/download/models-v1/rubiks_cube_dqn_final_models_v1.zip)
+
+- 학습 방법: Direct-4, Direct-10, Curriculum-10
+- 학습 시드: 22, 42, 123
+- 학습량: 모델별 1,000,000 환경 스텝
+- 중간 체크포인트를 제외한 최종 모델 9개 제공
+
+코드를 새 폴더에 다운로드한 뒤, 저장소 최상위에 모델 ZIP을
+압축 해제하세요. 기존 모델이 있는 폴더에는 덮어쓰지 마세요.
+
+자세한 사용법은 ZIP 내부 MODEL_README.txt를 참고하세요.
